@@ -1,0 +1,59 @@
+<div class="pub">
+  <div class="pub-left">
+    <img loading="lazy" alt="" class="intro-img {{publication.imgprop}}" src="{{ publication.imgurl | prepend: site.baseurl }}"/>
+  </div>
+  <div class="pub-right">
+    <div class="title">
+      {{ publication.title }}
+    </div>
+    <div class="authors">
+      {%- for author in publication.authors %}
+      {%- capture author_name -%}
+        {%- if author.me -%}<strong>{{ author.name }}</strong>{%- else -%}{{ author.name }}{%- endif -%}
+      {%- endcapture -%}
+      {%- if author.url and author.url != empty -%}
+        <a class="author" href="{{ author.url }}">{{ author_name }}</a>
+      {%- else -%}
+        <span class="author">{{ author_name }}</span>
+      {%- endif -%}
+      {%- if author.equal_contribution == nil and author.equal_advisory_contribution == nil -%}
+        {% if forloop.last == false %},{%- endif %}
+      {%- elsif author.equal_contribution -%}
+        {%- if forloop.last == false -%}*,
+        {%- elsif forloop.last == true -%}*
+        {% endif %}
+      {%- elsif author.equal_advisory_contribution -%}
+        {%- if forloop.last == false -%}<sup>†</sup>,
+        {%- elsif forloop.last == true -%}<sup>†</sup>
+        {% endif %}
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    {% if publication.oral %}
+    <div class="publisher">
+        <span class="publisher"> {{ publication.publisher }}</span>
+        <span class="publisher_oral">&nbsp ({{ publication.oral_text }})</span>
+    </div>
+    {% else %}
+    <div class="publisher">
+        <span class="publisher">{{ publication.publisher }}</span>
+    </div>
+    {% endif %}
+
+    {% include publication-description.html %}
+
+    <div class="publish">
+      <!--
+      <span class="publisher">{{ publication.publisher }}</span>
+      -->
+      <span class="status">{{ publication.status }}</span>
+      <span class="place">{{ publication.place }}</span>
+    </div>
+    <div class="tags">
+      {% for tag in publication.tags %}
+      <a class="tag" href="{{tag.url}}">{{ tag.name }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</div>

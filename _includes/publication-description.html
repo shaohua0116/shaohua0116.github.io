@@ -1,0 +1,7 @@
+{% assign description = publication.desc | strip %}
+{% unless description == empty %}
+<details class="paper-description">
+  <summary>Description</summary>
+  <p>{{ description }}</p>
+</details>
+{% endunless %}

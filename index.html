@@ -1,299 +1,50 @@
 ---
-layout: home
+layout: profile
+description: "Shao-Hua Sun, Associate Professor at National Taiwan University. Research in robot learning, reinforcement learning, program synthesis and generative models."
 ---
 
-<div id="bio" class="bio">
-  <h1 class="md-heading text-center">
-    Bio
-  </h1>
-  {% for c in site.data.bio.normal.content %}
-  <div class="bio-body">
-      {{ c[1] }}
+<section id="bio" class="hero" aria-labelledby="name">
+  <div class="bio-intro">
+    <h1 id="name"><span lang="en">Shao-Hua Sun</span> <span lang="zh-Hant">孫紹華</span></h1>
+    <p>{{ site.data.bio.normal.content.me }}</p>
   </div>
-  {% endfor %}
-  <div class="bio-bottom-margin">
-  </div>
-</div>
-
-<!-- INDUCTRY -->
-<div class="pub">
-</div>
-<div id="industry" class="industry">
-  <h1 class="md-heading text-center">
-    Industrial Outreach and Collaboration <!-- (產業界合作) -->
-  </h1>
-  <div class="industry-body">
-    {% for partnership in site.data.industry %}
-    <div class="industry-item">
-      <div class="industry-left">
-        {{ partnership.partner }}
-      </div>
-      <div class="industry-right">
-        {{ partnership.partnership }}
-      </div>
+  <div class="profile-card">
+    <div class="portrait-panel">
+      <img class="portrait" src="{{ site.data.bio.head_pic }}" width="1024" height="1024" alt="Shao-Hua Sun giving a talk">
     </div>
-    {% endfor %}
-  </div>
-</div>
-<div id="reachout" class="reachout">
-  <div class="reachout-body">
-      {{ site.data.bio.industry_reachout }}
-  </div>
-</div>
-
-
-<!-- NEWS -->
-<div class="pub">
-</div>
-<div id="news" class="news">
-  <h1 class="md-heading text-center">
-    News
-  </h1>
-  <div class="news-body">
-    {% for news in site.data.news %}
-    <div class="news-item">
-      <div class="news-left">
-        <div class="news-date">
-          {{ news.date }}
-        </div>
-      </div>
-      <div class="news-right">
-        <div class="news-news">
-          {{ news.news }}
-        </div>
-      </div>
-    </div>
-    {% endfor %}
-  </div>
-</div>
-
-<!--
-<div class="dissertation">
-<div id="bio" class="bio">
-  <h1 class="md-heading text-center">
-    Ph.D. Dissertation
-  </h1>
-  <div class="bio-body">
-      <strong>Title</strong>: {{ site.data.dissertation.title }} <br>
-      <div class="dissertation-abs">
-        <p>
-        <strong>Abstract</strong>: {{ site.data.dissertation.abstract }}
-        </p>
-      </div>
-      <strong>Dissertation committee</strong>: {{ site.data.dissertation.committee }} <br>
-        <img class="dissertation-img" src="./dissertation/dissertation_fig.png"/>
-        <div class="tags">
-          {% for tag in site.data.dissertation.tags %}
-          [<a class="tag" href="{{tag.url}}"> <strong>{{ tag.name }}</strong> </a>]
-          {% endfor %}
-        </div>
-  </div>
-</div>
-</div>
--->
-
-
-<!--
-<div class="research">
-<div id="bio" class="bio">
-  <h1 class="md-heading text-center">
-    Research Highlight - Program-Guided Robot Learning
-  </h1>
-  <div class="bio-body">
-      <div class="research-abs">
-        <p>{{ site.data.research.abstract }}</p>
-      </div>
-        <img class="research-img" src="./images/research_highlight.jpeg"/>
-  </div>
-</div>
-</div>
--->
-
-<div id="publications" class="publications">
-  <h1 class="md-heading text-center">
-    <!-- <i class="fa fa-file" aria-hidden="true"></i> -->
-    Publications
-  </h1>
-  <div class="pub-list">
-  {% for publication in site.data.publications %}
-  {% if publication.selected %}
-    <div class="pub">
-      <div class="pub-left">
-        <img class="intro-img {{publication.imgprop}}" src="{{ publication.imgurl | prepend: site.baseurl }}"/>
-      </div>
-      <div class="pub-right">
-        <div class="title">
-          {{ publication.title }}
-        </div>
-        <div class="authors">
-          {%- for author in publication.authors %}
-          {%- if author.url -%}
-              <a class="author" href="{{ author.url }}">
-          {%- else -%}
-              <a class="author">
-          {%- endif -%}
-              {%- if author.me -%}<strong> {%- endif -%}
-              {{author.name}}
-              {%- if author.me -%}</strong> {%- endif -%}
-          </a>
-          {%- if author.equal_contribution == nil and author.equal_advisory_contribution == nil -%}
-            {% if forloop.last == false %},{%- endif %}
-          {%- elsif author.equal_contribution -%}
-            {%- if forloop.last == false -%}*,
-            {%- elsif forloop.last == true -%}*
-            {% endif %}
-          {%- elsif author.equal_advisory_contribution -%}
-            {%- if forloop.last == false -%}<sup>†</sup>,
-            {%- elsif forloop.last == true -%}<sup>†</sup>
-            {% endif %}
-          {% endif %}
-          {% endfor %}
-        </div>
-
-        {% if publication.oral %}
-        <div class="publisher">
-            <span class="publisher"> {{ publication.publisher }}</span>
-            <span class="publisher_oral">&nbsp ({{ publication.oral_text }})</span>
-        </div>
-        {% else %}
-        <div class="publisher">
-            <span class="publisher">{{ publication.publisher }}</span>
-        </div>
-        {% endif %}
-        
-        <div class="desc">
-          <p>
-          {% if publication.desc contains '<!--more-->' %}
-            {{ publication.desc | split:'<!--more-->' | first }}
-          {% else %}
-            {{ publication.desc }}
-          {% endif %}
-          </p>
-        </div>
-        
-        <div class="publish">
-          <!--
-          <span class="publisher">{{ publication.publisher }}</span>
-          -->
-          <span class="status">{{ publication.status }}</span>
-          <span class="place">{{ publication.place }}</span>
-        </div>
-        <div class="tags">
-          {% for tag in publication.tags %}
-          [<a class="tag" href="{{tag.url}}"> <strong>{{ tag.name }}</strong> </a>]
-          {% endfor %}
-        </div>
-      </div>
-    </div>
-    {% endif %}
-    {% endfor %}
-</div>
-
-<!--
-<div class="button">
-  <h1 class="sm-heading text-center">
-    <a href="{{ '/publications/#publications' | prepend: site.baseurl }}">
-      <i class="fa fa-info-circle"></i> Full Publication List
-    </a>
-  </h1>
-</div> 
--->
-
-<!--
-<div id="timeline" class="timeline-brief">
-  <h1 class="md-heading text-center">
-    Timeline
-  </h1>
-
-  <div class="timeline-body">
-    {% for experience in site.data.experiences %}
-    {% if experience.brief == true %}
-    <div class="timeline-item">
-      <div class="timeline-date">
-        {{ experience.date }}
-      </div>
-      <div class="timeline-title">
-        {{ experience.title }}
-      </div>
-      <div class="timeline-desc">
-        {{ experience.desc }}
-      </div>
-      {% unless experience.host == false %}
-      <div class="timeline-host">
-        {{ experience.host.role }}: {{ experience.host.name }}
-      </div>
-      {% endunless %}
-      {% unless experience.lab == false %}
-      <div class="timeline-host">
-        {{ experience.lab.role }}: {{ experience.lab.name }}
-      </div>
-      {% endunless %}
-    </div>
-    {% endif %}
-    {% endfor %}
-    <div class="timeline-item">
+    <div class="profiles">
+      {{ site.data.bio.email }}
+      <div><a href="https://scholar.google.com/citations?user=uXsfnaQAAAAJ">Scholar</a> · <a href="https://www.linkedin.com/in/shaohua0116">LinkedIn</a> · <a href="https://twitter.com/shaohua0116">Twitter</a></div>
     </div>
   </div>
-</div>
+</section>
 
-<div class="button">
-  <h1 class="sm-heading text-center">
-    <a href="{{ '/timeline/#timeline' | prepend: site.baseurl }}">
-      <i class="fa fa-info-circle"></i> Full Timeline
-    </a>
-  </h1>
-</div> 
--->
+<section id="publications">
+  <div class="section-head"><h2>Research</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
+  {% include publication-list.html publications=site.data.publications highlights=true limit=5 %}
+</section>
 
-<!--
-<div id="implementation" class="implementation">
-  <h1 class="md-heading text-center">
-  Open Source Projects
-  </h1>
-  <div class="implementation-body">
-    {% for category in site.data.implementation %}
-      <div class="implementation-category">
-          <span> {{ category.category }} </span>
-      </div>
-      {% for project in category.projects %}
-        <div class="implementation-item">
-          <a class="implementation-role" href="{{ project.url }}"> {{ project.name }} </a>
-          <span class="implementation-activity"> {{ project.desc }} </span>
-        </div>
-      {% endfor %}
+<section id="students" class="opportunity">
+  <h2>Prospective students</h2>
+  <p>{{ site.data.bio.normal.content.hiring | split: '</span>: ' | last }}</p>
+</section>
+<section id="news">
+  <div class="section-head">
+    <h2>News</h2>
+    <nav class="news-controls" aria-label="News pages"></nav>
+  </div>
+  <div id="news-items">
+    {% include sort-conference-items.html items=site.data.news %}
+    {% for item in sorted_conference_items %}
+      <article><small>{{ item.date | date: '%b %Y' }}</small><div>{{ item.news }}</div></article>
     {% endfor %}
   </div>
-</div>
-
-<div id="service" class="service">
-  <h1 class="md-heading text-center">
-    Teaching
-  </h1>
-  <div class="service-body">
-    {% for teaching in site.data.teaching %}
-    <div class="service-item">
-      <span class="service-role">{{ teaching.semester }}</span>
-      <span class="service-activity">{{ teaching.course }}</span>
-    </div>
-    {% endfor %}
-  </div>
-</div>
--->
-
-<div class="pub">
-</div>
-<div id="service" class="service">
-  <h1 class="md-heading text-center">
-    Professional Activity
-  </h1>
-  <div class="service-body">
-    {% for service in site.data.service %}
-    <div class="service-item">
-      <span class="service-role">{{ service.role }}</span>
-      <span class="service-activity">{{ service.activity }}</span>
-    </div>
-    {% endfor %}
-  </div>
-</div>
-
-</div>
+  <script src="{{ '/js/news.js' | relative_url }}" defer></script>
+</section>
+<section id="industry"><h2>Industry collaboration</h2>
+  <dl>{% for item in site.data.industry %}<dt>{{ item.partner }}</dt><dd>{{ item.partnership }}</dd>{% endfor %}</dl>
+  <p>{{ site.data.bio.industry_reachout }}</p>
+</section>
+<section id="service"><h2>Professional activity</h2>
+  {% for item in site.data.service %}<article><strong>{{ item.role }}</strong><div>{{ item.activity }}</div></article>{% endfor %}
+</section>

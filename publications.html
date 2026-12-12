@@ -1,71 +1,14 @@
 ---
-layout: page
-description: "Full publication list for Shao-Hua"
-noindex:  true
+layout: profile
+title: All publications
+description: "Full publication list for Shao-Hua Sun"
+noindex: true
 ---
 
-<div id="publications" class="publications">
-  <h1 class="lg-heading text-center">
-    Full Publication List
-  </h1>
-
-  <div class="pub-navigator"></div>
-
-  {% for publication in site.data.publications %}
-  <div class="pub">
-    <div class="pub-left">
-      <img class="intro-img {{publication.imgprop}}" src="{{ publication.imgurl | prepend: site.baseurl }}"/>
-    </div>
-    <div class="pub-right">
-      <div class="title">
-        {{ publication.title }}
-      </div>
-      <div class="authors">
-        {% for author in publication.authors %}
-        <a class="author" href="{{ author.url }}">
-            {% if author.me %}<strong> {% endif %}
-            {{author.name}}
-            {% if author.me %}</strong> {% endif %}
-        </a>
-        {% if author.equal_contribution %}* {% endif %}
-        {% if author.equal_advisory_contribution %}† {% endif %}
-        {% if forloop.last == false %},{% endif %}
-        {% endfor %}
-      </div>
-      
-      {% if publication.oral %}
-      <div class="publisher">
-         <span class="publisher">in {{ publication.publisher }}</span>
-         <span class="publisher_oral">&nbsp ({{ publication.oral_text }})</span>
-      </div>
-      {% else %}
-      <div class="publisher">
-        <span class="publisher">in {{ publication.publisher }}</span>
-      </div>
-      {% endif %}
-
-      <div class="desc">
-        <p>{{ publication.desc }}</p>
-      </div>
-      <div class="publish">
-        <!--
-        <span class="publisher">{{ publication.publisher }}</span>
-        -->
-        <span class="status">{{ publication.status }}</span>
-        <span class="place">{{ publication.place }}</span>
-      </div>
-      <div class="tags">
-        {% for tag in publication.tags %}
-        [<a class="tag" href="{{tag.url}}"> <strong> {{ tag.name }} </strong> </a>]
-        {% endfor %}
-      </div>
-    </div>
+<section id="publications">
+  <div class="section-head">
+    <h1>All publications</h1>
+    <a href="{{ '/' | relative_url }}#publications">← Back to Research</a>
   </div>
-  {% endfor %}
-
-  <div class="button">
-    <h1 class="sm-heading text-center"><a href="{{ site.url }}">
-      <i class="fa fa-arrow-circle-left"></i> Back
-    </a></h1>
-  </div>
-</div>
+  {% include publication-list.html publications=site.data.publications %}
+</section>

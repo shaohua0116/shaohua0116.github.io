@@ -1,74 +1,119 @@
-- news: 'Two papers are accepted by <b><a href="https://icml.cc/Conferences/2026/Dates">ICML 2026</a></b>: <b>CooT 🐦: Learning to Coordinate In-Context with Coordination Transformers</b> and <b>SAD-Flower: Flow Matching for Safe, Admissible, and Dynamically Consistent Planning</b>.'
-  date: 'July 2026'
-- news: 'We are organizing the <b><a href="https://sites.google.com/view/rlxf-icml2026/home?authuser=0">RLxF: Reinforcement Learning from World Feedback</a></b> workshop at <b><a href="https://icml.cc/Conferences/2026/Dates">ICML 2026</a></b>.'
-  date: 'July 2026'
-- news: 'Our paper <b>Game-Time: Evaluating Temporal Dynamics in Spoken Language Models</b> is accepted by <b><a href="https://2026.ieeeicassp.org/">ICASSP 2026</a></b>.'
-  date: 'Jan 2026'
-- news: 'Three papers are accepted by <b><a href="https://2026.eacl.org/">EACL 2026</a></b>: <b>Adaptive Helpfulness–Harmlessness Alignment with Preference Vectors</b>, <b>Rethinking Creativity Evaluation: A Critical Analysis of Existing Creativity Evaluations</b>, and <b>BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation</b>.'
-  date: 'Jan 2026'
-- news: "I gave a talk on <b><a href='https://drive.google.com/file/d/1JvIT_AjlGaFBFYiVx43wseEsZeoYJN7t/view?usp=sharing'>Imitation Learning with Diffusion Models</a></b> at <a href='https://embeddedvisionworkshop.wordpress.com/'>The 21th Embedded Vision Workshop at ICCV 2025</a>."
-  date: 'Oct 2025'
-- news: 'Our paper <b>Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning</b> is accepted by <b><a href="https://neurips.cc/">NeurIPS 2025</a></b>.'
-  date: 'Sep 2025'
-- news: 'We are organizing the <b><a href="https://rational-robots.github.io/">Resource-Rational Robot Learning</a></b> workshop at <b><a href="https://www.corl.org/">CoRL 2025</a></b>.'
-  date: 'Sep 2025'
-- news: 'We are organizing the <b><a href="https://robot-world-modeling.github.io/">Robotics World Modeling</a></b> workshop at <b><a href="https://www.corl.org/">CoRL 2025</a></b>.'
-  date: 'Sep 2025'
-- news: "I gave a talk on <b><a href='https://drive.google.com/file/d/1ejDT7qIZmoIx3_6g8WowCITTmTJ9fWO2/view?usp=drive_link'>Program-Guided Robot Learning</a></b> at <a href='https://conf2025.aiacademy.tw/'>Taiwan AI Academy Annual Conference 2025</a>."
-  date: 'Sep 2025'
-- news: 'We are organizing the <b><a href="https://prl-workshop.github.io/">Workshop on Programmatic Reinforcement Learning</a></b> at <b><a href="https://rl-conference.cc/">RLC 2025</a></b>.'
-  date: 'Aug 2025'
-- news: 'We are organizing the <b><a href="https://pral-workshop.github.io/">Programmatic Representations for Agent Learning</a></b> workshop at <b><a href="https://icml.cc/Conferences/2025/Dates/">ICML 2025</a></b>.'
-  date: 'July 2025'
-    # - news: "I gave <b><a href='https://drive.google.com/file/d/1os1Tqo5QTaPSzhxNcchTmoLbdzq9h7O8/view?usp=drive_l'>A Tutorial on Programmatic Reinforcement Learning</a></b> at <a href='https://sites.google.com/view/aiforum2025/%E9%A6%96%E9%A0%81'>AI Forum 2025</a>."
-    #   date: 'June 2025'
-    ## - news: 'Our paper <b>Action-Constrained Imitation Learning</b> is accepted by <b><a href="https://icml.cc/Conferences/2025/Dates/">ICML 2025</a></b>.'
-    ##   date: 'May 2025'
-    ## - news: 'Our paper <b>SimTube: Generating Simulated Video Comments through Multimodal AI and User Personas</b> is accepted by <b><a href="https://iui.acm.org/2025/">IUI 2025</a></b>.'
-    ##   date: 'Feb 2025'
-    ## - news: 'Four papers are accepted by <b><a href="https://iclr.cc/Conferences/2025/Dates">ICLR 2025</a></b>: <b>Synthesizing Programmatic Reinforcement Learning Policies with Large Language Model Guided Search</b>, <b>HERO: Human-Feedback Efficient Reinforcement Learning for Online Diffusion Model Finetuning</b>, <b>Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs</b>, and <b>QMP: Q-switch Mixture of Policies for Multi-Task Behavior Sharing</b>.'
-    ##   date: 'Jan 2025'
-    ## - news: "I talked about <b><a href='https://drive.google.com/file/d/1os1Tqo5QTaPSzhxNcchTmoLbdzq9h7O8/view?usp=drive_link'>Diffusion Imitation Learning</a></b> at <a href='https://www.nycu.edu.tw/nycu/ch/index'>National Yang Ming Chiao Tung University</a> (hosted by Prof. <a href='https://pinghsieh.github.io/'>Ping-Chun Hsieh</a>) and <a href='https://nthu-en.site.nthu.edu.tw/'>National Tsing Hua University</a> (hosted by Prof. <a href='https://pinghsieh.github.io'>Yi-Shin Chen</a>)."
-    ##   date: 'Dec 2024'
-    ## - news: '<a href="https://jungyhuk.github.io/">Xinyun Chen</a>, <a href="https://webdocs.cs.ualberta.ca/~santanad/">Levi Lelis</a> and I organized a tutorial on <b>Generating Programmatic Solutions: Algorithms and Applications of Programmatic Reinforcement Learning and Code Generation</b> at <b><a href="https://neurips.cc/Conferences/2024/Dates">NeurIPS 2024</a></b>. My slide can be found <a href="https://drive.google.com/file/d/10x7KE7w9yU47bToFVC-dKpuP-0lPRbmU/view?usp=drive_link">here</a>.'
-    ##   date: 'Dec 2024'
-    ## - news: 'Four papers are accepted by <b><a href="https://neurips.cc/Conferences/2024/Dates">NeurIPS 2024</a></b>: <b>Hierarchical Programmatic Option Framework</b>, <b>Diffusion Imitation from Observation</b>, <b>Diffusion-Reward Adversarial Imitation Learning</b>, and <b>REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR</b>.'
-    ##   date: 'Sep 2024'
-    ## - news: 'Our paper <b>LLM Discussion: Enhancing the Creativity of Large Language Models via Discussion Framework and Role-Play</b> is accepted by <b><a href="https://colmweb.org/">COLM 2024</a></b>.'
-    ##   date: 'July 2024'
-    # - news: 'Our paper <b>Diffusion Model-Augmented Behavioral Cloning</b> is accepted by <b><a href="https://icml.cc/Conferences/2024/Dates">ICML 2024</a></b>.'
-  #   date: 'May 2024'
-    # - news: "I gave a talk at <a href='https://groups.oist.jp/mlss'>The Machine Learning Summer School in Okinawa 2024</a> on <b><a href='./slides/MLSS2024.pdf'>Learning to Synthesize Programs as Interpretable and Generalizable Reinforcement Learning Policies</a></b>."
-  #   date: 'Mar 2024'
-    # - news: 'Our papers <b>Learning to Act from Actionless Video through Dense Correspondences</b> and <b>Integrating Planning and Deep Reinforcement Learning via Automatic Induction of Task Substructures</b> are accepted by <b><a href="https://iclr.cc/Conferences/2024/Dates">ICLR 2024</a></b>.'
-    #   date: 'Oct 2023'
-# - news: 'I gave a talk on <a href="./slides/pomp.pdf"><b>Addressing Long-Horizon Tasks by Integrating Program Synthesis and State Machines</b></a> at <a href="https://aair-lab.github.io/genplan23/index.html#program">Generalization in Planning Workshop at NeurIPS 2023</a>.'
-#   date: 'Dec 2023'
-# - news: 'I organized a tutorial on <a href="https://shaohua0116.github.io/acml2023_tutorial/"><b>Neural Program Synthesis and Induction</b></a> at <a href="https://www.acml-conf.org/2023/index.html">ACML 2023</a>.'
-#   date: 'Nov 2023'
-# - news: 'Our paper <b>Location-aware Visual Question Generation with Lightweight Models</b> is accepted by <b><a href="https://2023.emnlp.org/">EMNLP 2023</a></b>.'
-#  date: 'Oct 2023'
-# - news: 'Our paper <b>Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance</b> is accepted by <b><a href="https://www.corl2023.org/">CoRL 2023</a></b> for an <b>oral</b> presentation.'
-#   date: 'Aug 2023'
-# - news: "I gave a talk at <a href='https://nthu-en.site.nthu.edu.tw/'>National Tsing Hua University</a> on <b><a href='https://drive.google.com/file/d/1Jwh59RQwYUQo9NNSE12oxA-mtbKq-9QD/view?usp=share_link'>Program-Guided Robot Learning</a></b> hosted by Prof. <a href='https://elsalab.ai/about'>Chun-Yi Lee</a> and Prof. <a href='https://theochiu.wixsite.com/nthucs'>Te-Chuan Chiu</a>."
-#   date: 'June 2023'
-    # - news: "I gave a guest lecture for the Machine Learning course at NTU on <b><a href='https://drive.google.com/file/d/1x6iLEBFH8G_rd1y1pFW8sc0nY6dhaog2/view?usp=share_link'>Neural Program Synthesis and Neural Program Induction</a></b> hosted by Prof. <a href='https://speech.ee.ntu.edu.tw/~hylee/index.php'>Hung-yi Lee</a>."
-    #   date: 'May 2023'
-    # - news: "I gave a talk at <a href='https://aiforum2023.cs.nthu.edu.tw/'>TAAI AI Forum 2023</a> on <b><a href='https://drive.google.com/file/d/1nzDcQkG1VUb4Xt36eTdwxNFRgs9cyJhK/view?usp=share_link'>Learning to Synthesize Programs as Interpretable and Generalizable Reinforcement Learning Policies</a></b> hosted by Prof. <a href='https://www.csie.ntu.edu.tw/~htlin/'>Hsuan-Tien Lin</a>."
-    #  date: 'May 2023'
-    # - news: 'Our paper <b>Hierarchical Programmatic Reinforcement Learning via Learning to Compose Programs</b> is accepted by <b><a href="https://icml.cc/Conferences/2023/Dates">ICML 2023</a></b>.'
-    #  date: 'May 2023'
-  # - news: 'Our paper <b>Multimodal Model-Agnostic Meta-Learning via Task-Aware Modulation</b> is accepted by <b><a href="https://nips.cc/Conferences/2019/">NeurIPS 2019</a></b> as a <b>Spotlight</b> paper.'
-  #   date: 'Sep 2019'
-  # - news: 'Our paper <b>Feedback Adversarial Learning: Spatial Feedback for Improving Generative Adversarial Networks</b> is accepted by <b><a href="http://cvpr2019.thecvf.com/">CVPR 2019</a></b>.'
-  #   date: 'Feb 2019'
-  # - news: 'Our paper <b>Composing Complex Skills by Learning Transition Policies</b> is accepted by <b><a href="https://iclr.cc/Conferences/2019">ICLR 2019</a></b>.'
-  #   date: 'Dec 2018'
-  # - news: 'Our paper <b>Toward Multimodal Model-Agnostic Meta-Learning</b> is accepted by <b><a href="http://metalearning.ml/2018/">Meta-Learning Workshop at NeurIPS 2018</a></b>.'
-  # date: 'Nov 2018'
-  # - news: 'I gave a talk at <b><a href="https://icml.cc/Conferences/2018">ICML 2018</a></b> on our paper <b>Neural Program Synthesis from Diverse Demonstration Videos</b> (<b><a href="./images/slides/demo2program.pdf">slides</a></b>).'
-  #   date: 'Jul 2018'
-  # - news: 'Our paper <b>Multi-view to Novel view: Synthesizing Novel Views with Self-Learned Confidence</b> is accepted by <b><a href="https://eccv2018.org/">ECCV 2018</a></b>.'
-  #   date: 'Jul 2018'
-  # - news: 'Our paper <b>Neural Program Synthesis from Diverse Demonstration Videos</b> is accepted by <b><a href="https://icml.cc/Conferences/2018">ICML 2018</a></b>.'
-  #   date: 'May 2018'
+# Use ISO dates (YYYY-MM-DD). Use day 01 when only the month is known.
+# For conference papers, list conference editions under conferences and set workshop_paper for workshop papers.
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2608.08852">Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents</a> is accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> in the AI for Social Impact Special Track.'
+  date: '2027-01-01'
+  conferences: ['AAAI 2027']
+- news: 'I serve as a <a href="https://neurips.cc/Conferences/2026/Committees">Workshop Chair</a> at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
+  date: '2026-12-01'
+- news: 'My PhD student <a href="https://coyoung41.github.io/">Co Yong</a> is co-organizing the <a href="https://ptaworkshop.github.io/">PTA: From Pretrained Representations to Acting Agents</a> workshop at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
+  date: '2026-12-01'
+- news: 'My PhD student <a href="https://joycelyn-chen.github.io/">Jing-Wen Joycelyn Chen</a> is co-organizing the <a href="https://robowm-ws.github.io/">Robot Learning with World Models: Capabilities, Frontiers, and Challenges</a> workshop at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
+  date: '2026-12-01'
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2608.24571">SMITH: Joint Optimization of Tool Creation and Use for Large Language Model Agents</a> is accepted by <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
+  date: '2026-12-01'
+  conferences: ['NeurIPS 2026']
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2608.21031">PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration</a> is accepted at the <a href="https://www.robot-learning.ml/2026/">8th Robot Learning Workshop at NeurIPS 2026</a> and the <a href="https://agentic-robotics-workshop.github.io/">Workshop on Agentic Robotics at CoRL 2026</a>.'
+  date: '2026-10-01'
+  conferences: ['NeurIPS 2026', 'CoRL 2026']
+  workshop_paper: true
+- news: 'Our paper <a class="paper-link" href="https://openreview.net/pdf?id=EumxjaTQ8F">Less Tuning, Better Planning: Simplifying Offline Model-Based Planning</a> is accepted as a Spotlight at the <a href="https://decision-making-offline2online-icml2026.github.io/">DEMO Workshop at ICML 2026</a>.'
+  date: '2026-07-01'
+  conferences: ['ICML 2026']
+  workshop_paper: true
+- news: 'Two papers are accepted by <a href="https://icml.cc/Conferences/2026/Dates">ICML 2026</a>: <a class="paper-link" href="https://arxiv.org/abs/2506.23549">CooT 🐦: Learning to Coordinate In-Context with Coordination Transformers</a> and <a class="paper-link" href="https://arxiv.org/abs/2511.05355">SAD-Flower: Flow Matching for Safe, Admissible, and Dynamically Consistent Planning</a>.'
+  date: '2026-07-01'
+  conferences: ['ICML 2026']
+- news: 'We are organizing the <a href="https://sites.google.com/view/rlxf-icml2026/home?authuser=0">RLxF: Reinforcement Learning from World Feedback</a> workshop at <a href="https://icml.cc/Conferences/2026/Dates">ICML 2026</a>.'
+  date: '2026-07-01'
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2509.26388">Game-Time: Evaluating Temporal Dynamics in Spoken Language Models</a> is accepted by <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a>.'
+  date: '2026-01-01'
+  conferences: ['ICASSP 2026']
+- news: 'Three papers are accepted by <a href="https://2026.eacl.org/">EACL 2026</a>: <a class="paper-link" href="https://arxiv.org/abs/2504.20106">Adaptive Helpfulness–Harmlessness Alignment with Preference Vectors</a>, <a class="paper-link" href="https://arxiv.org/abs/2508.05470">Rethinking Creativity Evaluation: A Critical Analysis of Existing Creativity Evaluations</a>, and <a class="paper-link" href="https://aclanthology.org/2026.eacl-long.369/">BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation</a>.'
+  date: '2026-01-01'
+  conferences: ['EACL 2026']
+- news: "I gave a talk on <a href='https://drive.google.com/file/d/1JvIT_AjlGaFBFYiVx43wseEsZeoYJN7t/view?usp=sharing'>Imitation Learning with Diffusion Models</a> at <a href='https://embeddedvisionworkshop.wordpress.com/'>The 21th Embedded Vision Workshop at ICCV 2025</a>."
+  date: '2025-10-01'
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2501.14315">Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning</a> is accepted by <a href="https://neurips.cc/">NeurIPS 2025</a>.'
+  date: '2025-09-01'
+  conferences: ['NeurIPS 2025']
+- news: 'We are organizing the <a href="https://rational-robots.github.io/">Resource-Rational Robot Learning</a> workshop at <a href="https://www.corl.org/">CoRL 2025</a>.'
+  date: '2025-09-01'
+- news: 'We are organizing the <a href="https://robot-world-modeling.github.io/">Robotics World Modeling</a> workshop at <a href="https://www.corl.org/">CoRL 2025</a>.'
+  date: '2025-09-01'
+- news: "I gave a talk on <a href='https://drive.google.com/file/d/1ejDT7qIZmoIx3_6g8WowCITTmTJ9fWO2/view?usp=drive_link'>Program-Guided Robot Learning</a> at <a href='https://conf2025.aiacademy.tw/'>Taiwan AI Academy Annual Conference 2025</a>."
+  date: '2025-09-01'
+- news: 'We are organizing the <a href="https://prl-workshop.github.io/">Workshop on Programmatic Reinforcement Learning</a> at <a href="https://rl-conference.cc/">RLC 2025</a>.'
+  date: '2025-08-01'
+- news: 'We are organizing the <a href="https://pral-workshop.github.io/">Programmatic Representations for Agent Learning</a> workshop at <a href="https://icml.cc/Conferences/2025/Dates/">ICML 2025</a>.'
+  date: '2025-07-01'
+- news: "I gave <a href='https://drive.google.com/file/d/1os1Tqo5QTaPSzhxNcchTmoLbdzq9h7O8/view?usp=drive_l'>A Tutorial on Programmatic Reinforcement Learning</a> at <a href='https://sites.google.com/view/aiforum2025/%E9%A6%96%E9%A0%81'>AI Forum 2025</a>."
+  date: '2025-06-01'
+- news: 'Our paper <a class="paper-link" href="https://openreview.net/forum?id=NYi9B34E1e">Action-Constrained Imitation Learning</a> is accepted by <a href="https://icml.cc/Conferences/2025/Dates/">ICML 2025</a>.'
+  date: '2025-05-01'
+  conferences: ['ICML 2025']
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2411.09577">SimTube: Generating Simulated Video Comments through Multimodal AI and User Personas</a> is accepted by <a href="https://iui.acm.org/2025/">IUI 2025</a>.'
+  date: '2025-02-01'
+  conferences: ['IUI 2025']
+- news: 'Four papers are accepted by <a href="https://iclr.cc/Conferences/2025/Dates">ICLR 2025</a>: <a class="paper-link" href="https://arxiv.org/abs/2405.16450">Synthesizing Programmatic Reinforcement Learning Policies with Large Language Model Guided Search</a>, <a class="paper-link" href="https://arxiv.org/abs/2410.05116">HERO: Human-Feedback Efficient Reinforcement Learning for Online Diffusion Model Finetuning</a>, <a class="paper-link" href="https://openreview.net/forum?id=AgMpK7z4bz">Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs</a>, and <a class="paper-link" href="https://arxiv.org/abs/2302.00671">QMP: Q-switch Mixture of Policies for Multi-Task Behavior Sharing</a>.'
+  date: '2025-01-01'
+  conferences: ['ICLR 2025']
+- news: "I talked about <a href='https://drive.google.com/file/d/1os1Tqo5QTaPSzhxNcchTmoLbdzq9h7O8/view?usp=drive_link'>Diffusion Imitation Learning</a> at <a href='https://www.nycu.edu.tw/nycu/ch/index'>National Yang Ming Chiao Tung University</a> (hosted by Prof. <a href='https://pinghsieh.github.io/'>Ping-Chun Hsieh</a>) and <a href='https://nthu-en.site.nthu.edu.tw/'>National Tsing Hua University</a> (hosted by Prof. <a href='https://pinghsieh.github.io'>Yi-Shin Chen</a>)."
+  date: '2024-12-01'
+- news: '<a href="https://jungyhuk.github.io/">Xinyun Chen</a>, <a href="https://webdocs.cs.ualberta.ca/~santanad/">Levi Lelis</a> and I organized a tutorial on Generating Programmatic Solutions: Algorithms and Applications of Programmatic Reinforcement Learning and Code Generation at <a href="https://neurips.cc/Conferences/2024/Dates">NeurIPS 2024</a>. My slide can be found <a href="https://drive.google.com/file/d/10x7KE7w9yU47bToFVC-dKpuP-0lPRbmU/view?usp=drive_link">here</a>.'
+  date: '2024-12-01'
+- news: 'Four papers are accepted by <a href="https://neurips.cc/Conferences/2024/Dates">NeurIPS 2024</a>: <a class="paper-link" href="https://openreview.net/forum?id=FeCWZviCeP">Hierarchical Programmatic Option Framework</a>, <a class="paper-link" href="https://arxiv.org/abs/2410.05429">Diffusion Imitation from Observation</a>, <a class="paper-link" href="https://arxiv.org/abs/2405.16194">Diffusion-Reward Adversarial Imitation Learning</a>, and <a class="paper-link" href="https://arxiv.org/abs/2402.03988">REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR</a>.'
+  date: '2024-09-01'
+  conferences: ['NeurIPS 2024']
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2405.06373">LLM Discussion: Enhancing the Creativity of Large Language Models via Discussion Framework and Role-Play</a> is accepted by <a href="https://colmweb.org/">COLM 2024</a>.'
+  date: '2024-07-01'
+  conferences: ['COLM 2024']
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2302.13335">Diffusion Model-Augmented Behavioral Cloning</a> is accepted by <a href="https://icml.cc/Conferences/2024/Dates">ICML 2024</a>.'
+  date: '2024-05-01'
+  conferences: ['ICML 2024']
+- news: "I gave a talk at <a href='https://groups.oist.jp/mlss'>The Machine Learning Summer School in Okinawa 2024</a> on <a href='./slides/MLSS2024.pdf'>Learning to Synthesize Programs as Interpretable and Generalizable Reinforcement Learning Policies</a> (<a class='paper-link' href='https://arxiv.org/abs/2108.13643'>paper</a>)."
+  date: '2024-03-01'
+- news: 'I gave a talk on <a href="./slides/pomp.pdf">Addressing Long-Horizon Tasks by Integrating Program Synthesis and State Machines</a> (<a class="paper-link" href="https://arxiv.org/abs/2311.15960">paper</a>) at <a href="https://aair-lab.github.io/genplan23/index.html#program">Generalization in Planning Workshop at NeurIPS 2023</a>.'
+  date: '2023-12-01'
+  conferences: ['NeurIPS 2023']
+  workshop_paper: true
+- news: 'I organized a tutorial on <a href="https://shaohua0116.github.io/acml2023_tutorial/">Neural Program Synthesis and Induction</a> at <a href="https://www.acml-conf.org/2023/index.html">ACML 2023</a>.'
+  date: '2023-11-01'
+- news: 'Our papers <a class="paper-link" href="https://arxiv.org/abs/2310.08576">Learning to Act from Actionless Video through Dense Correspondences</a> and <a class="paper-link" href="https://openreview.net/forum?id=PR6RMsxuW7">Integrating Planning and Deep Reinforcement Learning via Automatic Induction of Task Substructures</a> are accepted by <a href="https://iclr.cc/Conferences/2024/Dates">ICLR 2024</a>.'
+  date: '2023-10-01'
+  conferences: ['ICLR 2024']
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2310.15129">Location-aware Visual Question Generation with Lightweight Models</a> is accepted by <a href="https://2023.emnlp.org/">EMNLP 2023</a>.'
+  date: '2023-10-01'
+  conferences: ['EMNLP 2023']
+- news: 'Our paper <a class="paper-link" href="https://openreview.net/pdf?id=a0mFRgadGO">Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance</a> is accepted by <a href="https://www.corl2023.org/">CoRL 2023</a> for an oral presentation.'
+  date: '2023-08-01'
+  conferences: ['CoRL 2023']
+- news: "I gave a talk at <a href='https://nthu-en.site.nthu.edu.tw/'>National Tsing Hua University</a> on <a href='https://drive.google.com/file/d/1Jwh59RQwYUQo9NNSE12oxA-mtbKq-9QD/view?usp=share_link'>Program-Guided Robot Learning</a> hosted by Prof. <a href='https://elsalab.ai/about'>Chun-Yi Lee</a> and Prof. <a href='https://theochiu.wixsite.com/nthucs'>Te-Chuan Chiu</a>."
+  date: '2023-06-01'
+- news: "I gave a guest lecture for the Machine Learning course at NTU on <a href='https://drive.google.com/file/d/1x6iLEBFH8G_rd1y1pFW8sc0nY6dhaog2/view?usp=share_link'>Neural Program Synthesis and Neural Program Induction</a> hosted by Prof. <a href='https://speech.ee.ntu.edu.tw/~hylee/index.php'>Hung-yi Lee</a>."
+  date: '2023-05-01'
+- news: "I gave a talk at <a href='https://aiforum2023.cs.nthu.edu.tw/'>TAAI AI Forum 2023</a> on <a href='https://drive.google.com/file/d/1nzDcQkG1VUb4Xt36eTdwxNFRgs9cyJhK/view?usp=share_link'>Learning to Synthesize Programs as Interpretable and Generalizable Reinforcement Learning Policies</a> (<a class='paper-link' href='https://arxiv.org/abs/2108.13643'>paper</a>) hosted by Prof. <a href='https://www.csie.ntu.edu.tw/~htlin/'>Hsuan-Tien Lin</a>."
+  date: '2023-05-01'
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2301.12950">Hierarchical Programmatic Reinforcement Learning via Learning to Compose Programs</a> is accepted by <a href="https://icml.cc/Conferences/2023/Dates">ICML 2023</a>.'
+  date: '2023-05-01'
+  conferences: ['ICML 2023']
+- news: 'Our paper <a class="paper-link" href="https://papers.nips.cc/paper/8296-multimodal-model-agnostic-meta-learning-via-task-aware-modulation">Multimodal Model-Agnostic Meta-Learning via Task-Aware Modulation</a> is accepted by <a href="https://nips.cc/Conferences/2019/">NeurIPS 2019</a> as a Spotlight paper.'
+  date: '2019-09-01'
+  conferences: ['NeurIPS 2019']
+- news: 'Our paper <a class="paper-link" href="https://openaccess.thecvf.com/content_CVPR_2019/html/Huh_Feedback_Adversarial_Learning_Spatial_Feedback_for_Improving_Generative_Adversarial_Networks_CVPR_2019_paper.html">Feedback Adversarial Learning: Spatial Feedback for Improving Generative Adversarial Networks</a> is accepted by <a href="http://cvpr2019.thecvf.com/">CVPR 2019</a>.'
+  date: '2019-02-01'
+  conferences: ['CVPR 2019']
+- news: 'Our paper <a class="paper-link" href="https://openreview.net/pdf?id=rygrBhC5tQ">Composing Complex Skills by Learning Transition Policies</a> is accepted by <a href="https://iclr.cc/Conferences/2019">ICLR 2019</a>.'
+  date: '2018-12-01'
+  conferences: ['ICLR 2019']
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/1812.07172">Toward Multimodal Model-Agnostic Meta-Learning</a> is accepted by <a href="http://metalearning.ml/2018/">Meta-Learning Workshop at NeurIPS 2018</a>.'
+  date: '2018-11-01'
+  conferences: ['NeurIPS 2018']
+  workshop_paper: true
+- news: 'I gave a talk at <a href="https://icml.cc/Conferences/2018">ICML 2018</a> on our paper <a class="paper-link" href="https://proceedings.mlr.press/v80/sun18a/sun18a.pdf">Neural Program Synthesis from Diverse Demonstration Videos</a> (<a href="./images/slides/demo2program.pdf">slides</a>).'
+  date: '2018-07-01'
+- news: 'Our paper <a class="paper-link" href="https://shaohua0116.github.io/Multiview2Novelview/sun2018multiview.pdf">Multi-view to Novel view: Synthesizing Novel Views with Self-Learned Confidence</a> is accepted by <a href="https://eccv2018.org/">ECCV 2018</a>.'
+  date: '2018-07-01'
+  conferences: ['ECCV 2018']
+- news: 'Our paper <a class="paper-link" href="https://proceedings.mlr.press/v80/sun18a/sun18a.pdf">Neural Program Synthesis from Diverse Demonstration Videos</a> is accepted by <a href="https://icml.cc/Conferences/2018">ICML 2018</a>.'
+  date: '2018-05-01'
+  conferences: ['ICML 2018']

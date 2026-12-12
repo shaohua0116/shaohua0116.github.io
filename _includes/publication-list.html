@@ -1,0 +1,11 @@
+{% include sort-conference-items.html items=include.publications %}
+{% assign sorted_publications = sorted_conference_items %}
+{% if include.highlights %}
+  {% assign sorted_publications = sorted_publications | where: 'robot_highlight', true %}
+{% endif %}
+{% if include.limit %}
+  {% assign sorted_publications = sorted_publications | slice: 0, include.limit %}
+{% endif %}
+{% for publication in sorted_publications %}
+  {% include publication.html %}
+{% endfor %}

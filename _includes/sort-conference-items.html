@@ -1,0 +1,27 @@
+{% assign main_papers = include.items | where_exp: 'item', 'item.conferences and item.workshop_paper != true' %}
+{% assign sort_keys = '' | split: ',' %}
+{% for item in include.items %}
+  {% assign sort_date = item.date %}
+  {% assign priority = '1' %}
+  {% if item.workshop_paper %}
+    {% comment %}A workshop sorts below the oldest matching main paper, even when its own date is later.{% endcomment %}
+    {% for conference in item.conferences %}
+      {% for paper in main_papers %}
+        {% if paper.conferences contains conference and paper.date <= sort_date %}
+          {% assign sort_date = paper.date %}
+          {% assign priority = '0' %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endif %}
+  {% assign source_order = forloop.rindex0 | prepend: '000000' | slice: -6, 6 %}
+  {% assign sort_key = sort_date | append: ':' | append: priority | append: ':' | append: source_order | append: ':' | append: forloop.index0 | split: ',' %}
+  {% assign sort_keys = sort_keys | concat: sort_key %}
+{% endfor %}
+{% assign sort_keys = sort_keys | sort | reverse %}
+{% assign sorted_conference_items = '' | split: ',' %}
+{% for sort_key in sort_keys %}
+  {% assign item_index = sort_key | split: ':' | last | plus: 0 %}
+  {% assign matching_item = include.items | slice: item_index, 1 %}
+  {% assign sorted_conference_items = sorted_conference_items | concat: matching_item %}
+{% endfor %}

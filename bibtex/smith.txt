@@ -1,0 +1,9 @@
+@inproceedings{tam2026smith,
+  title         = {Joint Optimization of Tool Creation and Use for Large Language Model Agents},
+  author        = {Tam, Zhi Rui and Lin, Chieh-Yen and Chen, Yun-Nung and Sun, Shao-Hua and Lee, Hung-yi},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year          = {2026},
+  eprint        = {2608.24571},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2608.24571}
+}

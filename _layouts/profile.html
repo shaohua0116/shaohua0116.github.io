@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }} · National Taiwan University</title>
+  <link rel="icon" href="/images/icon/sh_logo.png">
+  <link rel="stylesheet" href="/css/profile.css">
+  <link rel="stylesheet" href="{{ '/css/paper-description.css' | relative_url }}">
+</head>
+<body id="top">
+  {% include tags.html %}
+  <header>
+    <a class="identity" href="{{ '/' | relative_url }}#top"><img src="/images/icon/sh_logo.png" alt="Shao-Hua Sun, home"></a>
+    <button class="menu-toggle" type="button" hidden aria-label="Navigation menu" aria-controls="main-nav" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span></button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}#publications">Research</a>
+      <a href="{{ '/' | relative_url }}#students">Prospective students</a>
+      <a href="{{ '/' | relative_url }}#news">News</a>
+      <a href="{{ '/' | relative_url }}#industry">Industry collaboration</a>
+      <a href="{{ '/' | relative_url }}#service">Professional activity</a>
+    </nav>
+  </header>
+  <script src="{{ '/js/profile-menu.js' | relative_url }}" defer></script>
+  <main>{{ content }}</main>
+  <footer><span>{{ site.data.bio.name }}</span><a href="#top">Back to top ↑</a></footer>
+  {% include analytics.html %}
+</body>
+</html>

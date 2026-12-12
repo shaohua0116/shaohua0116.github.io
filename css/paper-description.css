@@ -1,0 +1,32 @@
+.paper-description,
+.paper-description > p,
+.pub-right > .tags > .tag {
+  font-size: 16px;
+}
+
+.paper-description > p {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.paper-description > summary {
+  display: list-item;
+  list-style: none;
+}
+
+.paper-description > summary::-webkit-details-marker {
+  display: none;
+}
+
+.paper-description > summary::after {
+  content: "";
+  display: inline-block;
+  margin-inline-start: .45em;
+  border-block: .26em solid transparent;
+  border-inline-start: .4em solid currentColor;
+  vertical-align: .08em;
+}
+
+.paper-description[open] > summary::after {
+  transform: rotate(90deg);
+}

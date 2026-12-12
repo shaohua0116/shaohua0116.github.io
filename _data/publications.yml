@@ -1,5 +1,180 @@
+# Use ISO dates (YYYY-MM-DD). Use day 01 when only the month is known.
+# For conference papers, list conference editions under conferences and set workshop_paper for workshop papers.
+- title: 'Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents'
+  date: '2026-08-01'
+  conferences: ['AAAI 2027']
+  imgurl: '/images/projects/teaching_monster.png'
+  imgprop: 'frame'
+  authors:
+    - name: Yi-Cheng Lin
+      url: 'https://dlion168.github.io/'
+    - name: Yu-Kai Guo
+      url: 'https://guoyukai-samuel.github.io/taigi-speech/'
+    - name: Szu-Chi Chen
+    - name: Bo-Han Feng
+    - name: Yun-Man Hsu
+    - name: Hsiang Hsieh
+    - name: Yu-Jung Lin
+    - name: Yue-Ling Wu
+    - name: Jia-Kai Dong
+      url: 'https://snooow1029.github.io/'
+    - name: An-Yu Cheng
+    - name: Yu-Han Huang
+    - name: Lok-Lam Ieong
+    - name: Kuan-Yu Chen
+      url: 'https://danielchen1128.github.io/'
+    - name: Ming-Douo Tchouang
+    - name: Shao-Hua Sun
+      url: 'https://shaohua0116.github.io/'
+      me: true
+    - name: Che Lin
+      url: 'https://www.idssp.ee.ntu.edu.tw/che-lin'
+    - name: Jian-Jiun Ding
+      url: 'https://www.ee.ntu.edu.tw/profile1.php?teacher_id=942019'
+    - name: Hung-yi Lee
+      url: 'https://speech.ee.ntu.edu.tw/~hylee/index.php'
+  desc: >-
+    The Teaching Monster Challenge measures how well AI agents generate complete instructional videos for a given topic and learner profile.
+    In the preliminary round, 77 teams submitted 1,612 videos.
+    A language-model judge screened submissions, crowd raters compared videos in pairs, and an expert panel ranked the finalists.
+    Systems scored higher on content accuracy and lesson structure than on presentation and adaptation to the learner.
+    The automated judge identified weak submissions but struggled to rank the strongest systems in line with human preferences.
+  tags:
+    - name: 'Paper'
+      url: 'https://arxiv.org/abs/2608.08852'
+    - name: 'Project Page'
+      url: 'https://teaching.monster/'
+    - name: 'Dataset'
+      url: 'https://huggingface.co/datasets/dlion168/teaching-monster-2026'
+    - name: 'Code'
+      url: 'https://github.com/dlion168/teaching-monster'
+    - name: 'Bibtex'
+      url: '/bibtex/teaching_monster.txt'
+  publisher: 'AAAI Conference on Artificial Intelligence (AAAI) 2027, AI for Social Impact Special Track'
+
+- title: 'Joint Optimization of Tool Creation and Use for Large Language Model Agents'
+  date: '2026-08-01'
+  conferences: ['NeurIPS 2026']
+  imgurl: '/images/projects/smith.png'
+  imgprop: 'frame'
+  authors:
+    - name: Zhi Rui Tam
+      url: 'https://zrt.wtf/'
+    - name: Chieh-Yen Lin
+      url: 'https://scholar.google.com/citations?user=-4rvt4AAAAAJ'
+    - name: Yun-Nung Chen
+      url: 'https://www.csie.ntu.edu.tw/~yvchen/'
+    - name: Shao-Hua Sun
+      url: 'https://shaohua0116.github.io/'
+      me: true
+    - name: Hung-yi Lee
+      url: 'https://speech.ee.ntu.edu.tw/~hylee/index.php'
+  desc: >-
+    SMITH trains a single language model to create and use tools through reinforcement learning.
+    On build tasks, the model writes a Python function and a JSON schema from a few examples.
+    On use tasks, it selects and calls a tool from the pool using its schema to answer a new question.
+    Separate rewards assess the schema, the code's behavior, and the final answer.
+    A four-billion-parameter model trained with SMITH achieves the highest average accuracy among evaluated methods on held-out procedural reasoning tasks and improves over the strongest same-backbone inference-time baseline on GQA.
+  tags:
+    - name: 'Paper'
+      url: 'https://arxiv.org/abs/2608.24571'
+    - name: 'Project Page'
+      url: 'https://tool-use-smith.github.io/'
+    - name: 'Code'
+      url: 'https://github.com/appier-research/smith'
+    - name: 'Bibtex'
+      url: '/bibtex/smith.txt'
+  publisher: 'Neural Information Processing Systems (NeurIPS) 2026'
+
+- title: 'PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration'
+  date: '2026-08-01'
+  conferences: ['NeurIPS 2026', 'CoRL 2026']
+  workshop_paper: true
+  imgurl: '/images/projects/physcap.png'
+  imgprop: 'frame'
+  robot_highlight: true
+  authors:
+    - name: Chen-Yu Lin
+      url: 'https://tripled0232.github.io/'
+      equal_contribution: true
+    - name: Jing-Wen Chen
+      url: 'https://joycelyn-chen.github.io/'
+      equal_contribution: true
+    - name: Hsueh-En Chang
+    - name: Hung-An Chen
+    - name: Sheng-Hsun Chang
+    - name: Chi-Pin Huang
+      url: 'https://jasper0314-huang.github.io/'
+    - name: Fu-En Yang
+      url: 'https://fuenyang1127.github.io/'
+    - name: Min-Hung Chen
+      url: 'https://minhungchen.netlify.app/'
+    - name: Yi-Ting Chen
+      url: 'https://sites.google.com/site/yitingchen0524/home'
+    - name: Yu-Chiang Frank Wang
+      url: 'https://vllab.ee.ntu.edu.tw/'
+    - name: Shao-Hua Sun
+      url: 'https://shaohua0116.github.io/'
+      me: true
+  desc: >-
+    PhysCaP extends code-as-policy agents so robots can actively measure hidden physical properties during manipulation.
+    Its training-free modules estimate object mass from joint torques during a lift and stiffness from gripper force and displacement during a squeeze.
+    A planner decides when more evidence is needed, a prioritizer ranks candidate interactions, and a coding agent turns those decisions into executable robot programs.
+    The authors evaluate PhysCaP on three real-world tabletop tasks and one simulated task in LIBERO.
+    Across the tabletop tasks, PhysCaP uses the fewest or tied-fewest interactions among the evaluated methods and has the shortest execution time on two of the three tasks.
+  tags:
+    - name: 'Paper'
+      url: 'https://arxiv.org/abs/2608.21031'
+    - name: 'Project Page'
+      url: 'https://physcap.github.io/'
+    - name: 'Code'
+      url: 'https://github.com/physcap/physcap'
+    - name: 'Video'
+      url: 'https://physcap.github.io/#video'
+    - name: 'Bibtex'
+      url: '/bibtex/physcap.txt'
+  publisher: '8th Robot Learning Workshop at NeurIPS 2026 and Workshop on Agentic Robotics at CoRL 2026'
+
+- title: 'Less Tuning, Better Planning: Simplifying Offline Model-Based Planning'
+  date: '2026-07-01'
+  conferences: ['ICML 2026']
+  workshop_paper: true
+  imgurl: '/images/projects/sharp.png'
+  imgprop: 'frame'
+  authors:
+    - name: Co Yong
+      url: 'https://coyoung41.github.io/'
+      equal_contribution: true
+    - name: Chan-Hung Yu
+      url: 'https://chanhungyu.github.io/'
+      equal_contribution: true
+    - name: Shao-Hua Sun
+      url: 'https://shaohua0116.github.io/'
+      me: true
+  desc: >-
+    Offline model-based planning lets a policy adapt at test time, but its performance can depend on a planning horizon tuned through online evaluation.
+    SHARP estimates model uncertainty with an ensemble of learned dynamics models and combines predicted returns across multiple rollout lengths.
+    It gives more weight to horizons where the models agree, so the effective horizon varies with the current state.
+    SHARP-BC uses a simple behavior cloning policy to propose candidate actions, avoiding the need to train a more elaborate offline policy for that role.
+    Across the evaluated tasks and datasets, SHARP-BC outperforms existing baselines with less online hyperparameter tuning.
+  tags:
+    - name: 'Paper'
+      url: 'https://openreview.net/pdf?id=EumxjaTQ8F'
+    - name: 'Project Page'
+      url: 'https://coyoung41.github.io/publications/01_SHARP/'
+    - name: 'OpenReview'
+      url: 'https://openreview.net/forum?id=EumxjaTQ8F'
+    - name: 'Workshop'
+      url: 'https://decision-making-offline2online-icml2026.github.io/'
+    - name: 'Bibtex'
+      url: '/bibtex/sharp.txt'
+  publisher: 'ICML 2026 Workshop on Decision-Making from Offline Datasets to Online Adaptation (DEMO)'
+  oral: true
+  oral_text: 'Spotlight'
+
 - title: 'CooT 🐦: Learning to Coordinate In-Context with Coordination Transformers'
-  date:  'May 202'
+  date: '2026-07-01'
+  conferences: ['ICML 2026']
   imgurl: '/images/projects/coot.png'
   imgprop: 'frame'
   selected: true
@@ -13,7 +188,7 @@
     - name: Dai-Jie Wu
       url:  'https://jaywu109.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'We propose Coordination Transformers (CooT), a framework that leverages in-context learning for real-time partner adaptation. Unlike prior ICL approaches that focus on task generalization, CooT is designed to generalize across diverse partner behaviors. Trained on trajectories from behavior-preferring agents, it learns to align actions with partner intentions purely through observation. We evaluate CooT on two challenging multi-agent benchmarks: Overcooked and Google Research Football. Results show that CooT consistently outperforms population-based methods, gradient-based fine-tuning, and Meta-RL baselines, achieving stable and rapid adaptation without parameter updates.'
   abstract: 'Effective coordination among unfamiliar partners remains a major challenge in multi-agent systems. Existing approaches, such as population-based methods, improve robustness through diversity but often lack mechanisms for efficient adaptation beyond the training distribution. Fine-tuning is also impractical for few-shot learning because it requires a large number of interactions for meaningful improvement. To address these limitations, we propose Coordination Transformers (CooT), a framework that leverages in-context learning (ICL) for real-time partner adaptation. Unlike prior ICL approaches that focus on task generalization, CooT is designed to generalize across diverse partner behaviors. Trained on trajectories from behavior-preferring agents, it learns to align actions with partner intentions purely through observation. We evaluate CooT on two challenging multi-agent benchmarks: Overcooked and Google Research Football. Results show that CooT consistently outperforms population-based methods, gradient-based fine-tuning, and Meta-RL baselines, achieving stable and rapid adaptation without parameter updates. Human evaluations also identify CooT as a preferred collaborator, and our ablations confirm its ability to adapt quickly to new partners and remain stable under sudden partner changes, making it reliable for real-world human-AI collaboration.'
@@ -30,7 +205,8 @@
   status:   ''
 
 - title: 'SAD-Flower: Flow Matching for Safe, Admissible, and Dynamically Consistent Planning'
-  date:  'May 2025'
+  date: '2026-07-01'
+  conferences: ['ICML 2026']
   imgurl: '/images/projects/sadflower.png'
   imgprop: 'frame'
   selected: true
@@ -45,7 +221,7 @@
     - name: Hsiu-Chin Lin
       url:  'https://sites.google.com/site/hsiuchinlin/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Stefan Georg Sosnowski
       url:  'https://www.ce.cit.tum.de/itr/sosnowski/'
@@ -66,7 +242,8 @@
   status:   ''
 
 - title: 'Game-Time: Evaluating Temporal Dynamics in Spoken Language Models'
-  date:  'May 2026'
+  date: '2026-05-01'
+  conferences: ['ICASSP 2026']
   imgurl: '/images/projects/game_time.png'
   imgprop: 'frame'
   selected: true
@@ -88,7 +265,7 @@
     - name: Yu Tsao
       url:  'https://homepage.citi.sinica.edu.tw/pages/yu.tsao/index_en.html'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Hung-yi Lee 
       url:  'https://speech.ee.ntu.edu.tw/~hylee/index.php'
@@ -109,7 +286,8 @@
   status:   ''
 
 - title: 'Adaptive Helpfulness–Harmlessness Alignment with Preference Vectors'
-  date:  'Mar 2026'
+  date: '2026-03-01'
+  conferences: ['EACL 2026']
   imgurl: '/images/projects/preference_vector.png'
   imgprop: 'frame'
   selected: true
@@ -133,7 +311,7 @@
     - name: Kuan-Hao Huang 
       url:  'https://khhuang.me/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'We propose Preference Vector, a novel framework inspired by task arithmetic. Instead of optimizing multiple preferences within a single objective, we train separate models on individual preferences, extract behavior shifts as preference vectors, and dynamically merge them at test time. This modular approach enables fine-grained, user-controllable preference adjustments and facilitates seamless integration of new preferences without retraining. Experiments show that our proposed Preference Vector framework improves helpfulness without excessive conservatism, allows smooth control over preference trade-offs, and supports scalable multi-preference alignment.'
   abstract: 'Ensuring that large language models (LLMs) are both helpful and harmless is a critical challenge, as overly strict constraints can lead to excessive refusals, while permissive models risk generating harmful content. Existing approaches, such as reinforcement learning from human feedback (RLHF) and direct preference optimization (DPO), attempt to balance these trade-offs but suffer from performance conflicts, limited controllability, and poor extendability. To address these issues, we propose Preference Vector, a novel framework inspired by task arithmetic. Instead of optimizing multiple preferences within a single objective, we train separate models on individual preferences, extract behavior shifts as preference vectors, and dynamically merge them at test time. This modular approach enables fine-grained, user-controllable preference adjustments and facilitates seamless integration of new preferences without retraining. Experiments show that our proposed Preference Vector framework improves helpfulness without excessive conservatism, allows smooth control over preference trade-offs, and supports scalable multi-preference alignment.'
@@ -148,7 +326,8 @@
   status:   ''
 
 - title: 'Rethinking Creativity Evaluation: A Critical Analysis of Existing Creativity Evaluations'
-  date:  'Mar 2026'
+  date: '2026-03-01'
+  conferences: ['EACL 2026']
   imgurl: '/images/projects/creativity_eval.png'
   imgprop: 'frame'
   selected: true
@@ -162,7 +341,7 @@
     - name: Yufei Tian
       url: 'https://yufeitian.github.io/website/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Nanyun Peng
       url:  'https://violetpeng.github.io/'
@@ -179,7 +358,8 @@
   status:   ''
 
 - title: 'BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation'
-  date:  'Mar 2026'
+  date: '2026-03-01'
+  conferences: ['EACL 2026']
   imgurl: '/images/projects/billy.png'
   imgprop: 'frame'
   selected: true
@@ -191,7 +371,7 @@
     - name: Li-Chun Lu 
       url: 'https://lichun-19.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Hung-Yi Lee
       url:  'https://speech.ee.ntu.edu.tw/~hylee/index.php'
@@ -210,7 +390,8 @@
   status:   ''
 
 - title: 'Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning'
-  date:  'Dec 2025'
+  date: '2025-12-01'
+  conferences: ['NeurIPS 2025']
   imgurl: '/images/projects/stm.png'
   imgprop: 'frame'
   selected: true
@@ -226,7 +407,7 @@
     - name: Yun-Nung Chen 
       url:  'https://www.csie.ntu.edu.tw/~yvchen/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Hung-Yi Lee
       url:  'https://speech.ee.ntu.edu.tw/~hylee/index.php'
@@ -243,7 +424,10 @@
   status:   ''
 
 - title: 'Implicit State Estimation via Video Replanning'
-  date:  'July 2025'
+  robot_highlight: true
+  date: '2025-07-01'
+  conferences: ['ICML 2025']
+  workshop_paper: true
   imgurl: '/images/projects/ise.png'
   imgprop: 'frame'
   selected: true
@@ -260,7 +444,7 @@
     - name: Yilun Du
       url:  'https://yilundu.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'We introduce a novel framework that integrates interaction-time data into the video planning process. Our approach updates model parameters online and filters out previously failed plans during generation. This enables implicit state estimation, allowing the system to adapt dynamically without explicitly modeling unknown state variables. We evaluate our framework through extensive experiments on a new simulated manipulation benchmark, demonstrating its ability to improve replanning performance and advance the field of video-based decision-making.'
   abstract: 'Video-based representations have gained prominence in planning and decision-making due to their ability to encode rich spatiotemporal dynamics and geometric relationships. These representations enable flexible and generalizable solutions for complex tasks such as object manipulation and navigation. However, existing video planning frameworks often struggle to adapt to failures at interaction time due to the incapability to reason about uncertainties in partially observed environments. To overcome these limitations, we introduce a novel framework that integrates interaction-time data into the planning process. Our approach updates model parameters online and filters out previously failed plans during generation. This enables implicit state estimation, allowing the system to adapt dynamically without explicitly modeling unknown state variables. We evaluate our framework through extensive experiments on a new simulated manipulation benchmark, demonstrating its ability to improve replanning performance and advance the field of video-based decision-making.'
@@ -275,7 +459,9 @@
   status:   ''
 
 - title: 'Action-Constrained Imitation Learning'
-  date:  'May 2025'
+  robot_highlight: true
+  date: '2025-05-01'
+  conferences: ['ICML 2025']
   imgurl: '/images/projects/acil.png'
   imgprop: 'frame'
   selected: true
@@ -290,7 +476,7 @@
     - name: Wei Hung 
     - name: Hung Yen Wu
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Ping-Chun Hsieh
       url:  'https://pinghsieh.github.io/'
@@ -307,7 +493,8 @@
   status:   ''
 
 - title: 'SimTube: Generating Simulated Video Comments through Multimodal AI and User Personas'
-  date:  'Feb 2025'
+  date: '2025-02-01'
+  conferences: ['IUI 2025']
   imgurl: '/images/projects/simtube.png'
   imgprop: 'frame'
   selected: true
@@ -323,7 +510,7 @@
       url:  'https://www.dgp.toronto.edu/~bryanw/'
       equal_advisory_contribution: true
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
       equal_advisory_contribution: true
   desc: "We introduce SimTube, a generative AI system designed to simulate audience feedback in the form of video comments before a video’s release. SimTube features a computational pipeline that integrates multimodal data from the video—such as visuals, audio, and metadata—with user personas derived from a broad and diverse corpus of audience demographics, generating varied and contextually relevant feedback. Furthermore, the system’s UI allows creators to explore and customize the simulated comments."
@@ -341,7 +528,8 @@
   status:   ''
 
 - title: 'Synthesizing Programmatic Reinforcement Learning Policies with Large Language Model Guided Search'
-  date:  'Jan 2025'
+  date: '2025-01-01'
+  conferences: ['ICLR 2025']
   imgurl: '/images/projects/llmgs.png'
   imgprop: 'frame'
   selected: true
@@ -355,7 +543,7 @@
     - name: Cheng-Wei Hung
     - name: Yen-Chun Chen
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: "We address the challenge of LLMs' inability to generate precise and grammatically correct programs in domain-specific languages (DSLs) by proposing a Pythonic-DSL strategy — an LLM is instructed to initially generate Python codes and then convert them into DSL programs. To further optimize the LLM-generated programs, we develop a search algorithm named Scheduled Hill Climbing, designed to efficiently explore the programmatic search space to improve the programs consistently."
   abstract: "Programmatic reinforcement learning (PRL) has been explored for representing policies through programs as a means to achieve interpretability and generalization. Despite promising outcomes, current state-of-the-art PRL methods are hindered by sample inefficiency, necessitating tens of millions of program-environment interactions. To tackle this challenge, we introduce a novel LLM-guided search framework (LLM-GS). Our key insight is to leverage the programming expertise and common sense reasoning of LLMs to enhance the efficiency of assumption-free, random-guessing search methods. We address the challenge of LLMs' inability to generate precise and grammatically correct programs in domain-specific languages (DSLs) by proposing a Pythonic-DSL strategy — an LLM is instructed to initially generate Python codes and then convert them into DSL programs. To further optimize the LLM-generated programs, we develop a search algorithm named Scheduled Hill Climbing, designed to efficiently explore the programmatic search space to improve the programs consistently. Experimental results in the Karel domain demonstrate our LLM-GS framework's superior effectiveness and efficiency. Extensive ablation studies further verify the critical role of our Pythonic-DSL strategy and Scheduled Hill Climbing algorithm. Moreover, we conduct experiments with two novel tasks, showing that LLM-GS enables users without programming skills and knowledge of the domain or DSL to describe the tasks in natural language to obtain performant programs."
@@ -370,7 +558,8 @@
   status:   ''
 
 - title: 'HERO: Human-Feedback Efficient Reinforcement Learning for Online Diffusion Model Finetuning'
-  date:  'Jan 2025'
+  date: '2025-01-01'
+  conferences: ['ICLR 2025']
   imgurl: '/images/projects/hero.png'
   imgprop: 'frame'
   selected: true
@@ -393,7 +582,7 @@
     - name: Wei-Hsiang Liao
       url:  'https://ai.sony/people/Weihsiang-Liao/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
       equal_advisory_contribution: true
     - name: Yuki Mitsufuji
@@ -412,14 +601,15 @@
   status:   ''
 
 - title: 'Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs'
-  date:  'Jan 2025'
+  date: '2025-01-01'
+  conferences: ['ICLR 2025']
   imgurl: '/images/projects/aram.png'
   imgprop: 'frame'
   selected: true
   authors:
     - name: Wei Hung 
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Ping-Chun Hsieh
       url:  'https://pinghsieh.github.io/'
@@ -436,7 +626,8 @@
   status:   ''
 
 - title: 'QMP: Q-switch Mixture of Policies for Multi-Task Behavior Sharing'
-  date:  'Jan 2025'
+  date: '2025-01-01'
+  conferences: ['ICLR 2025']
   imgurl: '/images/projects/qmp.png'
   imgprop: 'frame'
   selected: true
@@ -448,7 +639,7 @@
     - name: Injune Hwang
       url:  'https://hij0527.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Joseph J. Lim
       url:  'http://www-bcf.usc.edu/~limjj/'
@@ -467,7 +658,8 @@
   status:   ''
 
 - title: 'Hierarchical Programmatic Option Framework'
-  date:  'Sep 2024'
+  date: '2024-09-01'
+  conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/hipo.png'
   imgprop: 'frame'
   selected: true
@@ -482,7 +674,7 @@
       equal_contribution: true
       url:  'https://dannyliu15.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'We propose the Hierarchical Programmatic Option framework (HIPO), which aims to solve long and repetitive RL problems with human-readable programs as options (low-level policies). Specifically, we proposed a method that retrieves a set of effective, diverse, and compatible programs as options (programmatic options). Then, we learn a high-level policy to effectively reuse these programmatic options to solve reoccurring subtasks.'
   abstract: 'Deep reinforcement learning (deep RL) aims at learning policies to solve decision-making problems. However, previous approaches employed neural network policies for policy learning, making it hard to interpret the decision-making process. On the other hand, prior works (Trivedi et al., 2021; Liu et al., 2023; Carvalho et al., 2024) proposed to use human-readable programs as policies to increase the interpretability of the decision-making pipeline. However, programmatic policies generated by (Trivedi et al., 2021; Liu et al., 2023; Carvalho et al., 2024) can not effectively solve long and repetitive RL tasks and can not generalize to even longer horizon during testing. To solve these problems, we propose the Hierarchical Programmatic Option framework (HIPO), which aims to solve long and repetitive RL problems with human-readable programs as options (low-level policies). Specifically, we proposed a method that retrieves a set of effective, diverse, and compatible programs as options (programmatic options). Then, we learn a high-level policy to effectively reuse these programmatic options to solve reoccurring subtasks. Our proposed framework outperforms programmatic RL and deep RL baselines on various tasks. Ablation studies justify the effectiveness of our proposed search algorithm for retrieving a set of programmatic options.'
@@ -497,7 +689,9 @@
   status:   ''
 
 - title: 'Diffusion Imitation from Observation'
-  date:  'Sep 2024'
+  robot_highlight: true
+  date: '2024-09-01'
+  conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/difo.png'
   imgprop: 'frame'
   selected: true
@@ -508,8 +702,9 @@
     - name: Chun-Mao Lai
       url: 'https://www.mecoli.net/'
     - name: Dai-Jie Wu
+      url: 'https://jaywu109.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'Learning from Observation (LfO) aims to imitate experts by learning from state-only demonstrations without requiring action labels. We propose to integrate a diffusion model into the adversarial imitation learning from observation framework. Specifically, we employ a diffusion model to capture expert and agent transitions by generating the next state, given the current state. Then, we reformulate the learning objective to train the diffusion model as a binary classifier and use it to provide "realness" rewards for policy learning.'
   abstract: 'Learning from Observation (LfO) aims to imitate experts by learning from state-only demonstrations without requiring action labels. Existing adversarial imitation learning approaches learn a generator agent policy to produce state transitions that are indistinguishable to a discriminator that learns to classify agent and expert state transitions. Despite its simplicity in formulation, these methods are often sensitive to hyperparameters and brittle to train. Motivated by the recent success of diffusion models in generative modeling, we propose to integrate a diffusion model into the adversarial imitation learning from observation framework. Specifically, we employ a diffusion model to capture expert and agent transitions by generating the next state, given the current state. Then, we reformulate the learning objective to train the diffusion model as a binary classifier and use it to provide ``realness'' rewards for policy learning. Our proposed framework, Diffusion Imitation from Observation (DIFO), demonstrates superior performance in various continuous control domains, including navigation, locomotion, manipulation, and games.'
@@ -526,7 +721,8 @@
   status:   ''
 
 - title: 'Diffusion-Reward Adversarial Imitation Learning'
-  date:  'Sep 2024'
+  date: '2024-09-01'
+  conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/drail.png'
   imgprop: 'frame'
   selected: true
@@ -543,7 +739,7 @@
     - name: Min-Hung Chen
       url: 'https://minhungchen.netlify.app/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: "This work proposes Diffusion-Reward Adversarial Imitation Learning (DRAIL), which integrates a diffusion model into GAIL, aiming to yield more precise and smoother rewards for policy learning. Specifically, we propose a diffusion discriminative classifier to construct an enhanced discriminator; then, we design diffusion rewards based on the classifier's output for policy learning."
   abstract: "Imitation learning aims to learn a policy from observing expert demonstrations without access to reward signals from environments. Generative adversarial imitation learning (GAIL) formulates imitation learning as adversarial learning, employing a generator policy learning to imitate expert behaviors and discriminator learning to distinguish the expert demonstrations from agent trajectories. Despite its encouraging results, GAIL training is often brittle and unstable. Inspired by the recent dominance of diffusion models in generative modeling, this work proposes Diffusion-Reward Adversarial Imitation Learning (DRAIL), which integrates a diffusion model into GAIL, aiming to yield more precise and smoother rewards for policy learning. Specifically, we propose a diffusion discriminative classifier to construct an enhanced discriminator; then, we design diffusion rewards based on the classifier's output for policy learning. We conduct extensive experiments in navigation, manipulation, and locomotion, verifying DRAIL's effectiveness compared to prior imitation learning methods. Moreover, additional experimental results demonstrate the generalizability and data efficiency of DRAIL. Visualized learned reward functions of GAIL and DRAIL suggest that DRAIL can produce more precise and smoother rewards."
@@ -562,7 +758,8 @@
   status:   ''
 
 - title: 'REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR'
-  date:  'Sep 2024'
+  date: '2024-09-01'
+  conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/reborn.png'
   imgprop: 'frame'
   selected: true
@@ -579,7 +776,7 @@
     - name: Lin-shan Lee
       url:  'https://speech.ee.ntu.edu.tw/previous_version/lslNew.htm'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'We propose REBORN, which alternates between (1) training a segmentation model that predicts the boundaries of the segmental structures in speech signals and (2) training the phoneme prediction model, whose input is a segmental structure segmented by the segmentation model, to predict a phoneme transcription. Since supervised data for training the segmentation model is not available, we use reinforcement learning to train the segmentation model to favor segmentations that yield phoneme sequence predictions with a lower perplexity.'
   abstract: 'Unsupervised automatic speech recognition (ASR) aims to learn the mapping between the speech signal and its corresponding textual transcription without the supervision of paired speech-text data. A word/phoneme in the speech signal is represented by a segment of speech signal with variable length and unknown boundary, and this segmental structure makes learning the mapping between speech and text challenging, especially without paired data. In this paper, we propose REBORN, Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR. REBORN alternates between (1) training a segmentation model that predicts the boundaries of the segmental structures in speech signals and (2) training the phoneme prediction model, whose input is a segmental structure segmented by the segmentation model, to predict a phoneme transcription. Since supervised data for training the segmentation model is not available, we use reinforcement learning to train the segmentation model to favor segmentations that yield phoneme sequence predictions with a lower perplexity. We conduct extensive experiments and find that under the same setting, REBORN outperforms all prior unsupervised ASR models on LibriSpeech, TIMIT, and five non-English languages in Multilingual LibriSpeech. We comprehensively analyze why the boundaries learned by REBORN improve the unsupervised ASR performance.'
@@ -594,7 +791,8 @@
   status:   ''
     
 - title: 'LLM Discussion: Enhancing the Creativity of Large Language Models via Discussion Framework and Role-Play'
-  date:  'July 2023'
+  date: '2023-07-01'
+  conferences: ['COLM 2024']
   imgurl: '/images/projects/llm_discussion.png'
   imgprop: 'frame'
   selected: true
@@ -609,7 +807,7 @@
     - name: Hung-Yi Lee
       url:  'https://speech.ee.ntu.edu.tw/~hylee/index.php'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'Large language models (LLMs) have shown exceptional proficiency in natural language processing but often fall short of generating creative and original responses to open-ended questions. To enhance LLM creativity, our key insight is to emulate the human process of inducing collective creativity through engaging discussions with participants from diverse backgrounds and perspectives. To this end, we propose LLM Discussion, a three-phase discussion framework that facilitates vigorous and diverging idea exchanges and ensures convergence to creative answers. Moreover, we adopt a role-playing technique by assigning distinct roles to LLMs to combat the homogeneity of LLMs.'
   abstract: 'Large language models (LLMs) have shown exceptional proficiency in natural language processing but often fall short of generating creative and original responses to open-ended questions. To enhance LLM creativity, our key insight is to emulate the human process of inducing collective creativity through engaging discussions with participants from diverse backgrounds and perspectives. To this end, we propose LLM Discussion, a three-phase discussion framework that facilitates vigorous and diverging idea exchanges and ensures convergence to creative answers. Moreover, we adopt a role-playing technique by assigning distinct roles to LLMs to combat the homogeneity of LLMs. We evaluate the efficacy of the proposed framework with the Alternative Uses Test, Similarities Test, Instances Test, and Scientific Creativity Test through both LLM evaluation and human study. Our proposed framework outperforms single-LLM approaches and existing multi-LLM frameworks across various creativity metrics.'
@@ -624,12 +822,15 @@
   status:   ''
 
 - title: 'Diffusion Model-Augmented Behavioral Cloning'
-  date:  'Feb 2023'
+  robot_highlight: true
+  date: '2023-02-01'
+  conferences: ['ICML 2024']
   imgurl: '/images/projects/dbc.png'
   imgprop: 'frame'
   selected: true
   authors:
     - name: Shang-Fu Chen
+      url: 'https://shangfuchen.github.io/'
       equal_contribution: true
     - name: Hsiang-Chun Wang
       equal_contribution: true
@@ -637,7 +838,7 @@
       url:  'https://qaz159qaz159.github.io/'
     - name: Chun-Mao Lai
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'This work aims to augment BC by employing diffusion models for modeling expert behaviors, and designing a learning objective that leverages learned diffusion models to guide policy learning. To this end, we propose diffusion model-augmented behavioral cloning (Diffusion-BC) that combines our proposed diffusion model guided learning objective with the BC objective, which complements each other. Our proposed method outperforms baselines or achieves competitive performance in various continuous control domains, including navigation, robot arm manipulation, and locomotion.'
   abstract: 'Imitation learning addresses the challenge of learning by observing an expert demonstrations without access to reward signals from the environment. Behavioral cloning (BC) formulates imitation learning as a supervised learning problem and learns from sampled state-action pairs. Despite its simplicity, it often fails to capture the temporal structure of the task and the global information of expert demonstrations. This work aims to augment BC by employing diffusion models for modeling expert behaviors, and designing a learning objective that leverages learned diffusion models to guide policy learning. To this end, we propose diffusion model-augmented behavioral cloning (Diffusion-BC) that combines our proposed diffusion model guided learning objective with the BC objective, which complements each other. Our proposed method outperforms baselines or achieves competitive performance in various continuous control domains, including navigation, robot arm manipulation, and locomotion. Ablation studies justify our design choices and investigate the effect of balancing the BC and our proposed diffusion model objective.'
@@ -656,7 +857,9 @@
   status:   ''
 
 - title: 'Learning to Act from Actionless Videos through Dense Correspondences'
-  date:  'Nov 2023'
+  robot_highlight: true
+  date: '2023-11-01'
+  conferences: ['ICLR 2024']
   imgurl: '/images/projects/avdc.png'
   imgprop: 'frame'
   selected: true
@@ -668,7 +871,7 @@
     - name: Yilun Du
       url:  'https://yilundu.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Joshua B. Tenenbaum
       url:  'https://cocosci.mit.edu/josh'
@@ -687,7 +890,8 @@
   status:   ''
 
 - title: 'Integrating Planning and Deep Reinforcement Learning via Automatic Induction of Task Substructures'
-  date:  'Nov 2023'
+  date: '2023-11-01'
+  conferences: ['ICLR 2024']
   imgurl: '/images/projects/planning_drl.png'
   imgprop: 'frame'
   selected: true
@@ -697,7 +901,7 @@
     - name: Chi-Hsien Chang
       url:  'https://chi-hsienchang.github.io/salima/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Tian-Li Yu
       url:  'https://www.ee.ntu.edu.tw/profile1.php?id=745'
@@ -714,7 +918,9 @@
   status:   ''  
 
 - title: 'Addressing Long-Horizon Tasks by Integrating Program Synthesis and State Machines'
-  date:  'Nov 2023'
+  date: '2023-11-01'
+  conferences: ['NeurIPS 2023']
+  workshop_paper: true
   imgurl: '/images/projects/pomp.png'
   imgprop: 'frame'
   selected: false
@@ -729,7 +935,7 @@
     - name: Pu-Jen Cheng
       url:  'https://www.csie.ntu.edu.tw/~pjcheng/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'This work proposes Program Machine Policies (POMPs), which bridge the advantages of programmatic RL and state machine policies, allowing for the representation of complex behaviors and the address of long-term tasks. Specifically, we introduce a method that can retrieve a set of effective, diverse, compatible programs. Then, we use these programs as modes of a state machine and learn a transition function to transition among mode programs, allowing for capturing long-horizon repetitive behaviors.'
   abstract: 'Deep reinforcement learning excels in various domains but lacks generalizability and interoperability. Programmatic RL methods (Trivedi et al., 2021; Liu et al., 2023) reformulate solving RL tasks as synthesizing interpretable programs that can be executed in the environments. Despite encouraging results, these methods are limited to short-horizon tasks. On the other hand, representing RL policies using state machines (Inala et al., 2020) can inductively generalize to long-horizon tasks; however, it struggles to scale up to acquire diverse and complex behaviors. This work proposes Program Machine Policies (POMPs), which bridge the advantages of programmatic RL and state machine policies, allowing for the representation of complex behaviors and the address of long-term tasks. Specifically, we introduce a method that can retrieve a set of effective, diverse, compatible programs. Then, we use these programs as modes of a state machine and learn a transition function to transition among mode programs, allowing for capturing long-horizon repetitive behaviors. Our proposed framework outperforms programmatic RL and deep RL baselines on various tasks and demonstrates the ability to generalize to even longer horizons without any fine-tuning inductively. Ablation studies justify the effectiveness of our proposed search algorithm for retrieving a set of programs as modes.'
@@ -746,7 +952,8 @@
   status:   ''  
 
 - title: 'Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance'
-  date:  'Nov 2023'
+  date: '2023-11-01'
+  conferences: ['CoRL 2023']
   imgurl: '/images/projects/boss.gif'
   imgprop: 'frame'
   selected: true
@@ -764,7 +971,7 @@
     - name: Minsuk Chang
       url:  'https://minsukchang.com/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Joseph J. Lim
       url:  'https://clvrai.com/web_lim/'
@@ -783,7 +990,8 @@
   status:   ''
 
 - title: 'Hierarchical Programmatic Reinforcement Learning via Learning to Compose Programs'
-  date:  'Jan 2023'
+  date: '2023-01-01'
+  conferences: ['ICML 2023']
   imgurl: '/images/projects/hprl.png'
   imgprop: 'frame'
   selected: true
@@ -799,7 +1007,7 @@
     - name: Hung-Yi Lee
       url:  'https://speech.ee.ntu.edu.tw/~hylee/index.php'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'We re-formulate solving a reinforcement learning task as synthesizing a task-solving program that can be executed to interact with the environment and maximize the return. We first learn a program embedding space that continuously parameterizes a diverse set of programs sampled from a program dataset. Then, we train a meta-policy, whose action space is the learned program embedding space, to produce a series of programs (i.e., predict a series of actions) to yield a composed task-solving program.'
   abstract: 'Aiming to produce reinforcement learning (RL) policies that are human-interpretable and can generalize better to novel scenarios, Trivedi et al. (2021) present a method (LEAPS) that first learns a program embedding space to continuously parameterize diverse programs from a pre-generated program dataset, and then searches for a task-solving program in the learned program embedding space when given a task. Despite encouraging results, the program policies that LEAPS can produce are limited by the distribution of the program dataset. Furthermore, during searching, LEAPS evaluates each candidate program solely based on its return, failing to precisely reward correct parts of programs and penalize incorrect parts. To address these issues, we propose to learn a meta-policy that composes a series of programs sampled from the learned program embedding space. By composing programs, our proposed method can produce program policies that describe out-of-distributionally complex behaviors and directly assign credits to programs that induce desired behaviors. We design and conduct extensive experiments in the Karel domain. The experimental results show that our proposed framework outperforms baselines. The ablation studies confirm the limitations of LEAPS and justify our design choices.'
@@ -820,7 +1028,8 @@
   status:   ''
 
 - title: 'Location-Aware Visual Question Generation with Lightweight Models'
-  date:  'Nov 2023'
+  date: '2023-11-01'
+  conferences: ['EMNLP 2023']
   imgurl: '/images/projects/locavqg.png'
   imgprop: 'frame'
   selected: true
@@ -836,7 +1045,7 @@
     - name: Lun-Wei Ku
       url:  'https://academiasinicanlplab.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'This work introduces a novel task, location-aware visual question generation (LocaVQG), which aims to generate engaging questions from data relevant to a particular geographical location (e.g.,surrounding images and its GPS coordinate). To tackle this task, we present a dataset generation pipeline that leverages GPT-4 to produce diverse and sophisticated questions. We propose methods to train lightweight models which can reliably generate engaging questions from location-aware information. '
   abstract: 'This work introduces a novel task, location-aware visual question generation (LocaVQG), which aims to generate engaging questions from data relevant to a particular geographical location. Specifically, we represent such location-aware information with surrounding images and a GPS coordinate. To tackle this task, we present a dataset generation pipeline that leverages GPT-4 to produce diverse and sophisticated questions. Then, we aim to learn a lightweight model that can address the LocaVQG task and fit on an edge device, such as a mobile phone. To this end, we propose a method which can reliably generate engaging questions from location-aware information. Our proposed method outperforms baselines regarding human evaluation (e.g., engagement, grounding, coherence) and automatic evaluation metrics (e.g., BERTScore, ROUGE-2). Moreover, we conduct extensive ablation studies to justify our proposed techniques for both generating the dataset and solving the task.'
@@ -853,7 +1062,7 @@
   status:   ''
 
 - title: 'Hierarchical Neural Program Synthesis'
-  date:  'Mar 2023'
+  date: '2023-03-01'
   imgurl: '/images/projects/hnps.png'
   imgprop: 'frame'
   selected: false
@@ -867,7 +1076,7 @@
     - name: Joseph J. Lim
       url:  'https://clvrai.com/web_lim/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
   desc: 'Recent works in program synthesis have demonstrated encouraging results in a variety of domains such as string transformation, tensor manipulation, and describing behaviors of embodied agents. Most existing program synthesis methods are designed to synthesize programs from scratch, generating a program token by token, line by line. This fundamentally prevents these methods from scaling up to synthesize programs that are longer or more complex. In this work, we present a scalable program synthesis framework that instead synthesizes a program by hierarchically composing programs.'
   abstract: 'Recent works in program synthesis have demonstrated encouraging results in a variety of domains such as string transformation, tensor manipulation, and describing behaviors of embodied agents. Most existing program synthesis methods are designed to synthesize programs from scratch, generating a program token by token, line by line. This fundamentally prevents these methods from scaling up to synthesize programs that are longer or more complex. In this work, we present a scalable program synthesis framework that instead synthesizes a program by hierarchically composing programs. The experimental results demonstrate that the proposed framework can synthesize programs that are significantly longer and more complex than the programs considered in prior program synthesis works.'
@@ -884,7 +1093,8 @@
   status:   ''
 
 - title: 'Skill-based Meta-Reinforcement Learning'
-  date:  'Dec 2021'
+  date: '2021-12-01'
+  conferences: ['ICLR 2022']
   imgurl: '/images/projects/simpl.png'
   imgprop: 'frame'
   selected: true
@@ -892,7 +1102,7 @@
     - name: Taewook Nam
       url: 'https://www.mlai-kaist.com/people'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Karl Pertsch
       url:  'https://kpertsch.github.io/'
@@ -916,7 +1126,8 @@
   oral_text: ''
   status:   ''
 - title: 'Learning to Synthesize Programs as Interpretable and Generalizable Policies'
-  date:  'Aug 2021'
+  date: '2021-08-01'
+  conferences: ['NeurIPS 2021']
   imgurl: '/images/projects/leaps.png'
   imgprop: 'frame'
   selected: true
@@ -927,7 +1138,7 @@
       url:  'https://jesbu1.github.io/'
       equal_contribution: true
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Joseph J. Lim
       url:  'http://www-bcf.usc.edu/~limjj/'
@@ -950,7 +1161,8 @@
   status:   ''
     
 - title: 'Generalizable Imitation Learning from Observation via Inferring Goal Proximity'
-  date:  'Aug 2021'
+  date: '2021-08-01'
+  conferences: ['NeurIPS 2021']
   imgurl: '/images/projects/goal.png'
   imgprop: 'frame'
   selected: true
@@ -962,7 +1174,7 @@
       equal_contribution: true
       url:  'https://www.andrewszot.com/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Joseph J. Lim
       url:  'http://www-bcf.usc.edu/~limjj/'
@@ -985,13 +1197,14 @@
   status:   ''
 
 - title: 'Program Guided Agent'
-  date:  'Apr 2020'
+  date: '2020-04-01'
+  conferences: ['ICLR 2020']
   imgurl: '/images/projects/pga.png'
   imgprop: 'frame'
   selected: true
   authors:
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Te-Lin Wu
     - name: Joseph J. Lim
@@ -1013,7 +1226,8 @@
   status:   ''
  
 - title: 'Multimodal Model-Agnostic Meta-Learning via Task-Aware Modulation'
-  date:  'Dec 2019'
+  date: '2019-12-01'
+  conferences: ['NeurIPS 2019']
   imgurl: '/images/projects/mmaml.png'
   imgprop: 'frame'
   selected: true
@@ -1022,7 +1236,7 @@
       url:  'https://vuoristo.github.io/'
       equal_contribution: true
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
       equal_contribution: true
     - name: Hexiang Hu
@@ -1053,7 +1267,8 @@
   # place:    'in Vancouver, Canada'
  
 - title: 'Feedback Adversarial Learning: Spatial Feedback for Improving Generative Adversarial Networks'
-  date:  'June 2019'
+  date: '2019-06-01'
+  conferences: ['CVPR 2019']
   imgurl: '/images/projects/fal.png'
   imgprop: 'frame'
   selected: true
@@ -1062,7 +1277,7 @@
       url:  'http://minyounghuh.com/'
       equal_contribution: true
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       equal_contribution: true
       me: true
     - name: Ning Zhang
@@ -1083,7 +1298,8 @@
   # place:    'in Long Beach, California, USA'
  
 - title: 'Composing Complex Skills by Learning Transition Policies'
-  date:  'May 2019'
+  date: '2019-05-01'
+  conferences: ['ICLR 2019']
   imgurl: '/images/projects/transition.png'
   imgprop: 'frame'
   selected: true
@@ -1092,7 +1308,7 @@
       url:  'http://youngwoon.github.io/'
       equal_contribution: true
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       equal_contribution: true
       me: true
     - name: Sriram Somasundaram
@@ -1123,7 +1339,9 @@
   # place:    'in New Orleans, USA'
     
 - title: 'Toward Multimodal Model-Agnostic Meta-Learning'
-  date:  'Dec 2018'
+  date: '2018-12-01'
+  conferences: ['NeurIPS 2018']
+  workshop_paper: true
   imgurl: '/images/projects/mumomaml.png'
   imgprop: 'frame'
   selected: false
@@ -1131,7 +1349,7 @@
     - name: Risto Vuorio
       url:  'https://vuoristo.github.io/'
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Hexiang Hu
       url:  'http://hexianghu.com/'
@@ -1153,13 +1371,14 @@
   # place:    'in Vancouver, Canada'
       
 - title: 'Multi-view to Novel View: Synthesizing Novel Views with Self-Learned Confidence'
-  date:  'Sep. 2018'
+  date: '2018-09-01'
+  conferences: ['ECCV 2018']
   imgurl: '/images/projects/view.png'
   imgprop: 'frame'
   selected: true
   authors:
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Minyoung Huh
       url:  'http://minyounghuh.com/'
@@ -1189,13 +1408,14 @@
       url:  '/bibtex/multiview.txt'
 
 - title: 'Neural Program Synthesis from Diverse Demonstration Videos'
-  date:  'Jul. 2018'
+  date: '2018-07-01'
+  conferences: ['ICML 2018']
   imgurl: '/images/projects/demo2program.png'
   imgprop: 'frame'
   selected: true
   authors:
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       equal_contribution: true
       me: true
     - name: Hyeonwoo Noh
@@ -1227,13 +1447,14 @@
   oral_text: 'Short talk'
 
 - title: 'Exploiting Image Structural Similarity for Single Image Rain Removal'
-  date:  'Oct. 2014'
+  date: '2014-10-01'
+  conferences: ['ICIP 2014']
   imgurl: '/images/projects/rain.png'
   imgprop: 'frame'
   selected: false
   authors:
     - name: Shao-Hua Sun
-      url:  ''
+      url:  'https://shaohua0116.github.io/'
       me: true
     - name: Shang-Pu Fan
       url:  '#'
