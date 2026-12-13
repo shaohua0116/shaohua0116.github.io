@@ -1,4 +1,4 @@
-{% assign main_papers = include.items | where_exp: 'item', 'item.conferences and item.workshop_paper != true' %}
+{% assign main_papers = include.items | where_exp: 'item', 'item.conferences' | where_exp: 'item', 'item.workshop_paper != true' %}
 {% assign sort_keys = '' | split: ',' %}
 {% for item in include.items %}
   {% assign sort_date = item.date %}
