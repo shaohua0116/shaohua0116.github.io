@@ -1,10 +1,10 @@
 # Use ISO dates (YYYY-MM-DD). Use day 01 when only the month is known.
 # For conference papers, list conference editions under conferences and set workshop_paper for workshop papers.
-- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2608.08852">Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents</a> is accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> in the AI for Social Impact Special Track.'
-  date: '2027-01-01'
-  conferences: ['AAAI 2027']
 - news: 'I serve as a <a href="https://neurips.cc/Conferences/2026/Committees">Workshop Chair</a> at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
   date: '2026-12-01'
+- news: 'Our paper <a class="paper-link" href="https://arxiv.org/abs/2608.08852">Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents</a> is accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> in the AI for Social Impact Special Track.'
+  date: '2026-12-01'
+  conferences: ['AAAI 2027']
 - news: 'My PhD student <a href="https://coyoung41.github.io/">Co Yong</a> is co-organizing the <a href="https://ptaworkshop.github.io/">PTA: From Pretrained Representations to Acting Agents</a> workshop at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
   date: '2026-12-01'
 - news: 'My PhD student <a href="https://joycelyn-chen.github.io/">Jing-Wen Joycelyn Chen</a> is co-organizing the <a href="https://robowm-ws.github.io/">Robot Learning with World Models: Capabilities, Frontiers, and Challenges</a> workshop at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>.'
