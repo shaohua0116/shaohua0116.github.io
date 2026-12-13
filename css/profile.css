@@ -29,11 +29,11 @@ header a { color: inherit; text-decoration: none; }
 nav { flex: 1; justify-content: flex-end; }
 nav a { white-space: nowrap; }
 .identity img { width: 36px; }
-footer { border-top: 1px solid var(--line); }
+main:not(:has(> #students:last-child)) + footer { border-top: 1px solid var(--line); }
 section { padding: clamp(20px, 3vw, 36px) 0; }
 section + :is(#publications, #news, #industry, #service) { padding-top: clamp(25px, 3.75vw, 45px); }
 /* Let the next heading supply the gap after these unboxed sections. */
-#bio, #news, #industry { padding-bottom: 0; }
+#bio, #publications:has(+ #news), #publications:has(+ #news) > .pub:last-child, #news, #industry { padding-bottom: 0; }
 #bio p:last-child, #industry > p:last-child { margin-bottom: 0; }
 #news-items article:not([hidden]):not(:has(~ article:not([hidden]))) { padding-bottom: 0; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 205px); gap: 4%; align-items: center; }

@@ -24,10 +24,6 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
   {% include publication-list.html publications=site.data.publications highlights=true limit=5 %}
 </section>
 
-<section id="students" class="opportunity">
-  <h2>Prospective students</h2>
-  <p>{{ site.data.bio.normal.content.hiring | split: '</span>: ' | last }}</p>
-</section>
 <section id="news">
   <div class="section-head">
     <h2>News</h2>
@@ -47,4 +43,23 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
 </section>
 <section id="service"><h2>Professional activity</h2>
   {% for item in site.data.service %}<article><strong>{{ item.role }}</strong><div>{{ item.activity }}</div></article>{% endfor %}
+</section>
+
+<section id="students" class="opportunity">
+  <h2>Prospective students</h2>
+  <p>I am looking for students interested in robot learning, reinforcement learning, program synthesis, generative models, and foundation models. To learn about our group, please visit our <a href="https://nturll.xyz/">lab website</a> or take a look at our <a href="https://drive.google.com/file/d/1INWuY1oYVQvc0ycZi5kjvRuGfGudUU-6/view?usp=sharing">lab introduction slides</a>.</p>
+
+  <p><strong>How to apply.</strong> Please complete the form for your role below. I review the submissions myself, so there is no need to email me separately. If you have a specific matter to discuss, please start your email subject line with <strong>[NTU RLL Application]</strong>. I only read and respond to application emails that include this prefix at the start of the subject line.</p>
+
+  <p><strong>Graduate students.</strong> I can advise students admitted to any of the following at NTU: the Data Science and Smart Networking Group (電信所丙組／資料科學與智慧網路組) in the Graduate Institute of Communication Engineering, the Graduate Institute of AI (人工智慧研究所), or the Data Science Degree Program (資料科學學位學程).</p>
+  <ul>
+    <li><strong>M.S. students.</strong> If you are interested in joining my group, please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdP-31gBzHmk6u-5GTNwQ4LpdtRmbJrgYQ7YlIPxqWzFy4Wkw/viewform">M.S. application form</a>.</li>
+    <li><strong>Ph.D. students.</strong> I generally consider applicants who have worked with me for at least one year or have a strong recommendation from someone I know well. I may make exceptions for outstanding applicants. If you meet either criterion or would like to be considered for an exception, please complete the <a href="https://forms.gle/MZZ7EAKbbHBnzd599">Ph.D. application form</a>.</li>
+  </ul>
+
+  <p><strong>Undergraduates, research assistants, interns, and visitors.</strong> We also welcome undergraduate students, research assistants (RAs), interns, visiting students, and visiting researchers with a range of backgrounds and experience levels.</p>
+  <ul>
+    <li><strong>NTU undergraduate students.</strong> We generally consider students who can work on site for at least 20 hours per week, participate regularly in lab meetings, and sustain this commitment for at least one year. Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFg1ogZ1ounBhH4TbTtjlaIH7w3XMTnro02fBV7XUltUNbZA/viewform">undergraduate application form</a>.</li>
+    <li><strong>Visitors, interns, and research assistants.</strong> This category includes visiting undergraduates from outside NTU, visiting researchers, interns, and RAs. We require an on-site commitment of at least one year. That said, we do not consider applications for summer-only internships or research visits. We may consider a shorter stay for experienced applicants who have published at least one paper at a leading machine learning or robotics conference, such as NeurIPS, ICML, ICLR, CoRL, ICRA, and RSS. Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHsMKiWSuXGH7r1Wjtpy_Pj2VuaaCbAreQOd7u5ckRTy6Jbw/viewform">visitor, intern, and RA application form</a>.</li>
+  </ul>
 </section>
