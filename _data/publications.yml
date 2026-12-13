@@ -1446,27 +1446,27 @@
   oral: false
   oral_text: 'Short talk'
 
-- title: 'Exploiting Image Structural Similarity for Single Image Rain Removal'
-  date: '2014-10-01'
-  conferences: ['ICIP 2014']
-  imgurl: '/images/projects/rain.png'
-  imgprop: 'frame'
-  selected: false
-  authors:
-    - name: Shao-Hua Sun
-      url:  'https://shaohua0116.github.io/'
-      me: true
-    - name: Shang-Pu Fan
-      url:  '#'
-    - name: Yu-Chiang Frank Wang
-      url:  'http://vllab.ee.ntu.edu.tw/members.html'
-  publisher:  'International Conference on Image Processing (ICIP) 2014'
-  oral: false
-  status:   ''
-  # place:    'in Paris, France'
-  desc: 'Without any prior knowledge or user interaction, single image rain removal has been a challenging task. By observing the limitations of standard batch-mode learning-based methods, we propose to exploit the structural similarity of the image bases for solving this task. By formulating the basis selection as an optimization problem, we are able to disregard those associated with rain patterns while the detailed image information can be preserved. Experiments on both synthetic and real-world images will verify the effectiveness of our proposed method.'
-  tags:
-    - name: 'Paper'
-      url:  'http://mml.citi.sinica.edu.tw/papers/ICIP_2014_Sun.pdf'
-    - name: 'Bibtex'
-      url:  '/bibtex/rain.txt'
+    # - title: 'Exploiting Image Structural Similarity for Single Image Rain Removal'
+    #   date: '2014-10-01'
+    #   conferences: ['ICIP 2014']
+    #   imgurl: '/images/projects/rain.png'
+    #   imgprop: 'frame'
+    #   selected: false
+    #   authors:
+    #     - name: Shao-Hua Sun
+    #       url:  'https://shaohua0116.github.io/'
+    #       me: true
+    #     - name: Shang-Pu Fan
+    #       url:  '#'
+    #     - name: Yu-Chiang Frank Wang
+    #       url:  'http://vllab.ee.ntu.edu.tw/members.html'
+    #   publisher:  'International Conference on Image Processing (ICIP) 2014'
+    #   oral: false
+    #   status:   ''
+    #   # place:    'in Paris, France'
+    #   desc: 'Without any prior knowledge or user interaction, single image rain removal has been a challenging task. By observing the limitations of standard batch-mode learning-based methods, we propose to exploit the structural similarity of the image bases for solving this task. By formulating the basis selection as an optimization problem, we are able to disregard those associated with rain patterns while the detailed image information can be preserved. Experiments on both synthetic and real-world images will verify the effectiveness of our proposed method.'
+    #   tags:
+    #     - name: 'Paper'
+    #       url:  'http://mml.citi.sinica.edu.tw/papers/ICIP_2014_Sun.pdf'
+    #     - name: 'Bibtex'
+    #       url:  '/bibtex/rain.txt'
