@@ -59,6 +59,7 @@ p, dd { max-width: 75ch; }
 .pub { grid-template-columns: minmax(152.064px, 209.088px) minmax(0, 1fr); align-items: start; }
 .pub-right:only-child { grid-column: 1 / -1; }
 .paper-description summary { font-weight: 400; }
+.publisher_oral { display: inline-block; margin-inline-start: .25rem; }
 .intro-img { display: block; width: 100%; max-width: 209.088px; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--cardinal); border-radius: 14px; }
 .title { font: 600 1.125rem/1.3 system-ui, sans-serif; margin-bottom: .4rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .9rem; }
@@ -137,14 +138,14 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
 .news-controls button[aria-current="page"] { background: var(--cardinal); color: white; }
 
 
-.news-category {
-  justify-self: start;
+.news-category { justify-self: start; }
+.news-category, .publisher_oral {
   padding: .15rem .55rem;
-  border-radius: 999px;
+  border-radius: 6px;
   font-size: .81rem;
   line-height: 1.5;
 }
-.news-category--paper { background: #f2dcdc; color: var(--cardinal); }
+.news-category--paper, .publisher_oral { background: #f2dcdc; color: var(--cardinal); }
 .news-category--organization { background: #dfe7f0; color: #2f4d6b; }
 .news-category--talk { background: #e0e9e2; color: #355744; }
 .news-category--workshop-talk { background: #eae1ef; color: #60446f; }
