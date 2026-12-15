@@ -32,6 +32,7 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
   <div id="news-items">
     {% include sort-conference-items.html items=site.data.news %}
     {% for item in sorted_conference_items %}
+      {% if item.date < site.news_start_date %}{% continue %}{% endif %}
       <article><small>{{ item.date | date: '%b %Y' }}</small><div>{{ item.news }}</div></article>
     {% endfor %}
   </div>

@@ -43,3 +43,6 @@ scss:
 # gems:
 plugins:
   ['jekyll-paginate', 'jekyll/scholar', 'jekyll-sitemap']
+
+# Earliest date shown in News (inclusive, YYYY-MM-DD).
+news_start_date: "2019-10-01"

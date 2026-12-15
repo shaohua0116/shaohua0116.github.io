@@ -1,7 +1,7 @@
 (() => {
   const items = document.querySelectorAll('#news-items article');
   const controls = document.querySelector('.news-controls');
-  const pageSize = 10;
+  const pageSize = 8;
   const pageCount = Math.ceil(items.length / pageSize);
   if (pageCount <= 1) return;
 
