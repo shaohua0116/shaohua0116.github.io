@@ -140,7 +140,7 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
 
 .news-category { justify-self: start; }
 .news-category, .publisher_oral {
-  padding: .15rem .55rem;
+  padding: .066825rem .55rem;
   border-radius: 6px;
   font-size: .81rem;
   line-height: 1.5;
