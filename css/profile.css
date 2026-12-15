@@ -39,8 +39,13 @@ section + :is(#publications, #news, #industry, #service) { padding-top: clamp(25
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 205px); gap: 4%; align-items: center; }
 .portrait { width: 100%; height: auto; display: block; border-radius: 20px; }
 small, dt { font-size: .78rem; font-weight: 600; line-height: 1.6; letter-spacing: .06em; color: var(--cardinal); }
+#industry dt, .industry-role { color: var(--cardinal); }
 #industry dt { font-size: 18px; }
 #industry dd { font-size: 16px; margin-top: 0; }
+.company-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: .65rem; list-style: none; padding: 0; margin: .5rem 0 1.25rem; }
+.company-list li { display: flex; align-items: center; gap: .65rem; }
+#industry .appointment { margin: .5rem 0 0; line-height: 1.65; }
+.company-list img { width: 54px; height: 40px; object-fit: contain; }
 #industry > p { margin-top: 1.5rem; }
 h1, h2 { font: 500 clamp(1.6rem, 3.2vw, 2.4rem)/1.08 system-ui, sans-serif; letter-spacing: -.045em; margin: 0 0 1.2rem; }
 section h2, .section-head h1 { font-size: clamp(1.44rem, 2.88vw, 2.16rem); }

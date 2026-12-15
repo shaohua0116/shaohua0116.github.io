@@ -1,0 +1,30 @@
+- name: Google
+  chinese: 谷歌
+  logo: /images/industry/google.png
+- name: NVIDIA
+  chinese: 輝達
+  logo: /images/industry/nvidia.png
+- name: TSMC
+  chinese: 台積電
+  logo: /images/industry/tsmc.png
+- name: ASUS
+  chinese: 華碩
+  logo: /images/industry/asus.png
+- name: Delta Electronics
+  chinese: 台達電
+  logo: /images/industry/delta-electronics.png
+- name: ITRI
+  chinese: 工研院
+  logo: /images/industry/itri.png
+- name: Appier
+  chinese: 沛星互動
+  logo: /images/industry/appier.png
+- name: SHEN NONG SHI
+  chinese: 神農氏
+  logo: /images/industry/shen-nong-shi.png
+- name: VICI Holdings
+  chinese: 威旭資訊
+  logo: /images/industry/vici-holdings.png
+- name: TrendForce
+  chinese: 集邦
+  logo: /images/industry/trendforce.png

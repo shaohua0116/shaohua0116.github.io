@@ -38,7 +38,19 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
   <script src="{{ '/js/news.js' | relative_url }}" defer></script>
 </section>
 <section id="industry"><h2>Industry collaboration</h2>
-  <dl>{% for item in site.data.industry %}<dt>{{ item.partner }}</dt><dd>{{ item.partnership }}</dd>{% endfor %}</dl>
+  <dl>
+    <dt>Sponsorship &amp; Collaboration</dt>
+    <dd><ul class="company-list">
+      {% for company in site.data.sponsors %}
+        <li><img src="{{ company.logo | relative_url }}" alt="" loading="lazy"><span>{{ company.name }} <span lang="zh-Hant">({{ company.chinese }})</span></span></li>
+      {% endfor %}
+    </ul></dd>
+    <dt>Industry Appointments</dt>
+    {% assign appier = site.data.sponsors | where: "name", "Appier" | first %}
+    <dd class="appointment">I have served as an <span class="industry-role">Adjunct Research Scientist</span> at {{ appier.name }} <span lang="zh-Hant">({{ appier.chinese }})</span> since May 2024.</dd>
+    {% assign vici = site.data.sponsors | where: "name", "VICI Holdings" | first %}
+    <dd class="appointment">I served as a <span class="industry-role">Machine Learning Technical Advisor</span> at {{ vici.name }} <span lang="zh-Hant">({{ vici.chinese }})</span> from May 1, 2023 to April 30, 2024.</dd>
+  </dl>
   <p>{{ site.data.bio.industry_reachout }}</p>
 </section>
 <section id="service"><h2>Professional activity</h2>
