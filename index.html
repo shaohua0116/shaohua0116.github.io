@@ -33,7 +33,11 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
     {% include sort-conference-items.html items=site.data.news %}
     {% for item in sorted_conference_items %}
       {% if item.date < site.news_start_date %}{% continue %}{% endif %}
-      <article><small>{{ item.date | date: '%b %Y' }}</small><div>{{ item.news }}</div></article>
+      <article>
+        <small>{{ item.date | date: '%b %Y' }}</small>
+        <span class="news-category news-category--{{ item.category | slugify }}">{{ item.category | escape }}</span>
+        <div class="news-copy">{{ item.news }}</div>
+      </article>
     {% endfor %}
   </div>
   <script src="{{ '/js/news.js' | relative_url }}" defer></script>
@@ -64,15 +68,21 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
 
   <p><strong>How to apply.</strong> Please complete the form for your role below. I review the submissions myself, so there is no need to email me separately. If you have a specific matter to discuss, please start your email subject line with <strong>[NTU RLL Application]</strong>. I only read and respond to application emails that include this prefix at the start of the subject line.</p>
 
-  <p><strong>Graduate students.</strong> I can advise students admitted to any of the following at NTU: the Data Science and Smart Networking Group (電信所丙組／資料科學與智慧網路組) in the Graduate Institute of Communication Engineering, the Graduate Institute of AI (人工智慧研究所), or the Data Science Degree Program (資料科學學位學程).</p>
-  <ul>
-    <li><strong>M.S. students.</strong> If you would like to join my group, please wait until you have been admitted to one of the NTU programs listed above before completing the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdP-31gBzHmk6u-5GTNwQ4LpdtRmbJrgYQ7YlIPxqWzFy4Wkw/viewform">M.S. application form</a>. If you are an international student, please also wait until you have received your admission offer before contacting me about funding.</li>
-    <li><strong>Ph.D. students.</strong> I generally consider applicants who have worked with me for at least one year or have a strong recommendation from someone I know well. I may make exceptions for outstanding applicants. You are welcome to fill out the <a href="https://forms.gle/MZZ7EAKbbHBnzd599">Ph.D. application form</a> before applying to NTU so we can discuss your research interests and whether my group would be a good fit for you.</li>
-  </ul>
+  <details class="applicant-group">
+    <summary>Graduate students.</summary>
+    <p>I can advise students admitted to any of the following at NTU: the Data Science and Smart Networking Group (電信所丙組／資料科學與智慧網路組) in the Graduate Institute of Communication Engineering, the Graduate Institute of AI (人工智慧研究所), or the Data Science Degree Program (資料科學學位學程).</p>
+    <ul>
+      <li><strong>M.S. students.</strong> If you would like to join my group, please wait until you have been admitted to one of the NTU programs listed above before completing the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdP-31gBzHmk6u-5GTNwQ4LpdtRmbJrgYQ7YlIPxqWzFy4Wkw/viewform">M.S. application form</a>. If you are an international student, please also wait until you have received your admission offer before contacting me about funding.</li>
+      <li><strong>Ph.D. students.</strong> I generally consider applicants who have worked with me for at least one year or have a strong recommendation from someone I know well. I may make exceptions for outstanding applicants. You are welcome to fill out the <a href="https://forms.gle/MZZ7EAKbbHBnzd599">Ph.D. application form</a> before applying to NTU so we can discuss your research interests and whether my group would be a good fit for you.</li>
+    </ul>
+  </details>
 
-  <p><strong>Undergraduates, research assistants, interns, and visitors.</strong> We also welcome undergraduate students, research assistants (RAs), interns, visiting students, and visiting researchers with a range of backgrounds and experience levels.</p>
-  <ul>
-    <li><strong>NTU undergraduate students.</strong> We generally consider students who can work on site for at least 20 hours per week, participate regularly in lab meetings, and sustain this commitment for at least one year. Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFg1ogZ1ounBhH4TbTtjlaIH7w3XMTnro02fBV7XUltUNbZA/viewform">undergraduate application form</a>.</li>
-    <li><strong>Visitors, interns, and research assistants.</strong> This category includes visiting undergraduates from outside NTU, visiting researchers, interns, and RAs. We require an on-site commitment of at least one year. That said, we do not consider applications for summer-only internships or research visits. We may consider a shorter stay for experienced applicants who have published at least one paper at a leading machine learning or robotics conference, such as NeurIPS, ICML, ICLR, CoRL, ICRA, and RSS. Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHsMKiWSuXGH7r1Wjtpy_Pj2VuaaCbAreQOd7u5ckRTy6Jbw/viewform">visitor, intern, and RA application form</a>.</li>
-  </ul>
+  <details class="applicant-group">
+    <summary>Undergraduates, research assistants, interns, and visitors.</summary>
+    <p>We also welcome undergraduate students, research assistants (RAs), interns, visiting students, and visiting researchers with a range of backgrounds and experience levels.</p>
+    <ul>
+      <li><strong>NTU undergraduate students.</strong> We generally consider students who can work on site for at least 20 hours per week, participate regularly in lab meetings, and sustain this commitment for at least one year. Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFg1ogZ1ounBhH4TbTtjlaIH7w3XMTnro02fBV7XUltUNbZA/viewform">undergraduate application form</a>.</li>
+      <li><strong>Visitors, interns, and research assistants.</strong> This category includes visiting undergraduates from outside NTU, visiting researchers, interns, and RAs. We require an on-site commitment of at least one year. That said, we do not consider applications for summer-only internships or research visits. We may consider a shorter stay for experienced applicants who have published at least one paper at a leading machine learning or robotics conference, such as NeurIPS, ICML, ICLR, CoRL, ICRA, and RSS. Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHsMKiWSuXGH7r1Wjtpy_Pj2VuaaCbAreQOd7u5ckRTy6Jbw/viewform">visitor, intern, and RA application form</a>.</li>
+    </ul>
+  </details>
 </section>

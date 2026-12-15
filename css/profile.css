@@ -58,17 +58,18 @@ p, dd { max-width: 75ch; }
 .pub, article { display: grid; grid-template-columns: 23% 1fr; align-items: center; gap: 3%; padding: .85rem 0; border-top: 1px solid var(--line); }
 .pub { grid-template-columns: minmax(152.064px, 209.088px) minmax(0, 1fr); align-items: start; }
 .paper-description summary { font-weight: 400; }
-.intro-img { display: block; width: 100%; max-width: 209.088px; aspect-ratio: 4 / 3; object-fit: contain; background: white; border: 1px solid var(--cardinal); border-radius: 14px; }
+.intro-img { display: block; width: 100%; max-width: 209.088px; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--cardinal); border-radius: 14px; }
 .title { font: 600 1.125rem/1.3 system-ui, sans-serif; margin-bottom: .4rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .9rem; }
 .opportunity { border: 0; border-radius: 16px; background: #efd8d8; padding-inline: clamp(20px, 4vw, 48px); }
-.opportunity > p, #industry dd, #industry > p { max-width: none; }
+.opportunity p, #industry dd, #industry > p { max-width: none; }
+.applicant-group p, .applicant-group ul { margin-block: .5rem .9rem; }
 dd { margin: .4rem 0 1rem; }
 summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .35rem 0; }
 .profiles { text-align: center; margin-top: .6rem; }
 .menu-toggle { display: none; }
 @media (min-width: 681px) {
-  #news article { grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; align-items: baseline; }
+  #news article { grid-template-columns: 6rem 7.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline; }
 }
 @media (max-width: 680px) {
   header, nav { gap: .8rem; }
@@ -106,6 +107,8 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
   .profile-card { grid-row: 2; width: min(100%, 210px); margin: 0 auto; }
   .intro-img { max-width: 183.744px; margin-inline: auto; }
   article { gap: .3rem; }
+  #news article { grid-template-columns: auto minmax(0, 1fr); column-gap: .65rem; }
+  .news-copy { grid-column: 1 / -1; }
 }
 
 .portrait-panel {
@@ -131,3 +134,17 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
 .news-controls button:hover { text-decoration: underline; }
 
 .news-controls button[aria-current="page"] { background: var(--cardinal); color: white; }
+
+
+.news-category {
+  justify-self: start;
+  padding: .15rem .55rem;
+  border-radius: 999px;
+  font-size: .81rem;
+  line-height: 1.5;
+}
+.news-category--paper { background: #f2dcdc; color: var(--cardinal); }
+.news-category--organization { background: #dfe7f0; color: #2f4d6b; }
+.news-category--talk { background: #e0e9e2; color: #355744; }
+.news-category--workshop-talk { background: #eae1ef; color: #60446f; }
+.news-category--tutorial { background: #eee5d7; color: #654b2c; }
