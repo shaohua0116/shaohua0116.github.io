@@ -1,7 +1,9 @@
-# Use ISO dates (YYYY-MM-DD). Use day 01 when only the month is known.
+# Use ISO dates (YYYY-MM-DD). Use the conference opening date for main-track papers.
+# Use the workshop date for workshop papers (latest listed workshop if there are several).
+# For other publications, use the chosen publication date, with day 01 for month-only dates.
 # For conference papers, list conference editions under conferences and set workshop_paper for workshop papers.
 - title: 'Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents'
-  date: '2026-08-01'
+  date: '2027-02-16'
   conferences: ['AAAI 2027']
   imgurl: '/images/projects/teaching_monster.png'
   imgprop: 'frame'
@@ -53,7 +55,7 @@
   publisher: 'AAAI Conference on Artificial Intelligence (AAAI) 2027, AI for Social Impact Special Track'
 
 - title: 'Joint Optimization of Tool Creation and Use for Large Language Model Agents'
-  date: '2026-08-01'
+  date: '2026-12-06'
   conferences: ['NeurIPS 2026']
   imgurl: '/images/projects/smith.png'
   imgprop: 'frame'
@@ -87,12 +89,12 @@
   publisher: 'Neural Information Processing Systems (NeurIPS) 2026'
 
 - title: 'PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration'
-  date: '2026-08-01'
+  robot_highlight: true
+  date: '2026-12-12'
   conferences: ['NeurIPS 2026', 'CoRL 2026']
   workshop_paper: true
   imgurl: '/images/projects/physcap.png'
   imgprop: 'frame'
-  robot_highlight: true
   authors:
     - name: Chen-Yu Lin
       url: 'https://tripled0232.github.io/'
@@ -136,7 +138,8 @@
   publisher: '8th Robot Learning Workshop at NeurIPS 2026 and Workshop on Agentic Robotics at CoRL 2026'
 
 - title: 'Less Tuning, Better Planning: Simplifying Offline Model-Based Planning'
-  date: '2026-07-01'
+  robot_highlight: true
+  date: '2026-07-11'
   conferences: ['ICML 2026']
   workshop_paper: true
   imgurl: '/images/projects/sharp.png'
@@ -173,7 +176,8 @@
   oral_text: 'Spotlight'
 
 - title: 'CooT 🐦: Learning to Coordinate In-Context with Coordination Transformers'
-  date: '2026-07-01'
+  robot_highlight: true
+  date: '2026-07-06'
   conferences: ['ICML 2026']
   imgurl: '/images/projects/coot.png'
   imgprop: 'frame'
@@ -205,7 +209,7 @@
   status:   ''
 
 - title: 'SAD-Flower: Flow Matching for Safe, Admissible, and Dynamically Consistent Planning'
-  date: '2026-07-01'
+  date: '2026-07-06'
   conferences: ['ICML 2026']
   imgurl: '/images/projects/sadflower.png'
   imgprop: 'frame'
@@ -242,7 +246,7 @@
   status:   ''
 
 - title: 'Game-Time: Evaluating Temporal Dynamics in Spoken Language Models'
-  date: '2026-05-01'
+  date: '2026-05-04'
   conferences: ['ICASSP 2026']
   imgurl: '/images/projects/game_time.png'
   imgprop: 'frame'
@@ -286,7 +290,7 @@
   status:   ''
 
 - title: 'Adaptive Helpfulness–Harmlessness Alignment with Preference Vectors'
-  date: '2026-03-01'
+  date: '2026-03-24'
   conferences: ['EACL 2026']
   imgurl: '/images/projects/preference_vector.png'
   imgprop: 'frame'
@@ -326,7 +330,7 @@
   status:   ''
 
 - title: 'Rethinking Creativity Evaluation: A Critical Analysis of Existing Creativity Evaluations'
-  date: '2026-03-01'
+  date: '2026-03-24'
   conferences: ['EACL 2026']
   imgurl: '/images/projects/creativity_eval.png'
   imgprop: 'frame'
@@ -358,7 +362,7 @@
   status:   ''
 
 - title: 'BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation'
-  date: '2026-03-01'
+  date: '2026-03-24'
   conferences: ['EACL 2026']
   imgurl: '/images/projects/billy.png'
   imgprop: 'frame'
@@ -390,7 +394,7 @@
   status:   ''
 
 - title: 'Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning'
-  date: '2025-12-01'
+  date: '2025-12-02'
   conferences: ['NeurIPS 2025']
   imgurl: '/images/projects/stm.png'
   imgprop: 'frame'
@@ -424,8 +428,7 @@
   status:   ''
 
 - title: 'Implicit State Estimation via Video Replanning'
-  robot_highlight: true
-  date: '2025-07-01'
+  date: '2025-07-19'
   conferences: ['ICML 2025']
   workshop_paper: true
   imgurl: '/images/projects/ise.png'
@@ -459,8 +462,7 @@
   status:   ''
 
 - title: 'Action-Constrained Imitation Learning'
-  robot_highlight: true
-  date: '2025-05-01'
+  date: '2025-07-13'
   conferences: ['ICML 2025']
   imgurl: '/images/projects/acil.png'
   imgprop: 'frame'
@@ -493,7 +495,7 @@
   status:   ''
 
 - title: 'SimTube: Generating Simulated Video Comments through Multimodal AI and User Personas'
-  date: '2025-02-01'
+  date: '2025-03-24'
   conferences: ['IUI 2025']
   imgurl: '/images/projects/simtube.png'
   imgprop: 'frame'
@@ -528,7 +530,7 @@
   status:   ''
 
 - title: 'Synthesizing Programmatic Reinforcement Learning Policies with Large Language Model Guided Search'
-  date: '2025-01-01'
+  date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/llmgs.png'
   imgprop: 'frame'
@@ -558,7 +560,7 @@
   status:   ''
 
 - title: 'HERO: Human-Feedback Efficient Reinforcement Learning for Online Diffusion Model Finetuning'
-  date: '2025-01-01'
+  date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/hero.png'
   imgprop: 'frame'
@@ -601,7 +603,7 @@
   status:   ''
 
 - title: 'Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs'
-  date: '2025-01-01'
+  date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/aram.png'
   imgprop: 'frame'
@@ -626,7 +628,7 @@
   status:   ''
 
 - title: 'QMP: Q-switch Mixture of Policies for Multi-Task Behavior Sharing'
-  date: '2025-01-01'
+  date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/qmp.png'
   imgprop: 'frame'
@@ -658,7 +660,7 @@
   status:   ''
 
 - title: 'Hierarchical Programmatic Option Framework'
-  date: '2024-09-01'
+  date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/hipo.png'
   imgprop: 'frame'
@@ -689,8 +691,7 @@
   status:   ''
 
 - title: 'Diffusion Imitation from Observation'
-  robot_highlight: true
-  date: '2024-09-01'
+  date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/difo.png'
   imgprop: 'frame'
@@ -721,7 +722,7 @@
   status:   ''
 
 - title: 'Diffusion-Reward Adversarial Imitation Learning'
-  date: '2024-09-01'
+  date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/drail.png'
   imgprop: 'frame'
@@ -758,7 +759,7 @@
   status:   ''
 
 - title: 'REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR'
-  date: '2024-09-01'
+  date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/reborn.png'
   imgprop: 'frame'
@@ -791,7 +792,7 @@
   status:   ''
     
 - title: 'LLM Discussion: Enhancing the Creativity of Large Language Models via Discussion Framework and Role-Play'
-  date: '2023-07-01'
+  date: '2024-10-07'
   conferences: ['COLM 2024']
   imgurl: '/images/projects/llm_discussion.png'
   imgprop: 'frame'
@@ -823,7 +824,7 @@
 
 - title: 'Diffusion Model-Augmented Behavioral Cloning'
   robot_highlight: true
-  date: '2023-02-01'
+  date: '2024-07-21'
   conferences: ['ICML 2024']
   imgurl: '/images/projects/dbc.png'
   imgprop: 'frame'
@@ -858,7 +859,7 @@
 
 - title: 'Learning to Act from Actionless Videos through Dense Correspondences'
   robot_highlight: true
-  date: '2023-11-01'
+  date: '2024-05-07'
   conferences: ['ICLR 2024']
   imgurl: '/images/projects/avdc.png'
   imgprop: 'frame'
@@ -890,7 +891,7 @@
   status:   ''
 
 - title: 'Integrating Planning and Deep Reinforcement Learning via Automatic Induction of Task Substructures'
-  date: '2023-11-01'
+  date: '2024-05-07'
   conferences: ['ICLR 2024']
   imgurl: '/images/projects/planning_drl.png'
   imgprop: 'frame'
@@ -917,42 +918,8 @@
   oral_text: ''
   status:   ''  
 
-- title: 'Addressing Long-Horizon Tasks by Integrating Program Synthesis and State Machines'
-  date: '2023-11-01'
-  conferences: ['NeurIPS 2023']
-  workshop_paper: true
-  imgurl: '/images/projects/pomp.png'
-  imgprop: 'frame'
-  selected: false
-  authors:
-    - name: Yu-An Lin
-      equal_contribution: true
-    - name: Chen-Tao Lee 
-      equal_contribution: true
-    - name: Guan-Ting Liu
-      equal_contribution: true
-      url:  'https://dannyliu15.github.io/'
-    - name: Pu-Jen Cheng
-      url:  'https://www.csie.ntu.edu.tw/~pjcheng/'
-    - name: Shao-Hua Sun
-      url:  'https://shaohua0116.github.io/'
-      me: true
-  desc: 'This work proposes Program Machine Policies (POMPs), which bridge the advantages of programmatic RL and state machine policies, allowing for the representation of complex behaviors and the address of long-term tasks. Specifically, we introduce a method that can retrieve a set of effective, diverse, compatible programs. Then, we use these programs as modes of a state machine and learn a transition function to transition among mode programs, allowing for capturing long-horizon repetitive behaviors.'
-  abstract: 'Deep reinforcement learning excels in various domains but lacks generalizability and interoperability. Programmatic RL methods (Trivedi et al., 2021; Liu et al., 2023) reformulate solving RL tasks as synthesizing interpretable programs that can be executed in the environments. Despite encouraging results, these methods are limited to short-horizon tasks. On the other hand, representing RL policies using state machines (Inala et al., 2020) can inductively generalize to long-horizon tasks; however, it struggles to scale up to acquire diverse and complex behaviors. This work proposes Program Machine Policies (POMPs), which bridge the advantages of programmatic RL and state machine policies, allowing for the representation of complex behaviors and the address of long-term tasks. Specifically, we introduce a method that can retrieve a set of effective, diverse, compatible programs. Then, we use these programs as modes of a state machine and learn a transition function to transition among mode programs, allowing for capturing long-horizon repetitive behaviors. Our proposed framework outperforms programmatic RL and deep RL baselines on various tasks and demonstrates the ability to generalize to even longer horizons without any fine-tuning inductively. Ablation studies justify the effectiveness of our proposed search algorithm for retrieving a set of programs as modes.'
-  tags:
-    - name: 'Paper'
-      url:  'https://arxiv.org/abs/2311.15960'
-    - name: 'Slide'
-      url:  './slides/pomp.pdf'
-    - name: 'Bibtex'
-      url:  '/bibtex/pomp.txt'
-  publisher:  'Generalization in Planning Workshop at Neural Information Processing Systems (NeurIPS) 2023'
-  oral: true
-  oral_text: 'Contributed talk'
-  status:   ''  
-
 - title: 'Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance'
-  date: '2023-11-01'
+  date: '2023-11-06'
   conferences: ['CoRL 2023']
   imgurl: '/images/projects/boss.gif'
   imgprop: 'frame'
@@ -990,7 +957,7 @@
   status:   ''
 
 - title: 'Hierarchical Programmatic Reinforcement Learning via Learning to Compose Programs'
-  date: '2023-01-01'
+  date: '2023-07-23'
   conferences: ['ICML 2023']
   imgurl: '/images/projects/hprl.png'
   imgprop: 'frame'
@@ -1028,7 +995,7 @@
   status:   ''
 
 - title: 'Location-Aware Visual Question Generation with Lightweight Models'
-  date: '2023-11-01'
+  date: '2023-12-06'
   conferences: ['EMNLP 2023']
   imgurl: '/images/projects/locavqg.png'
   imgprop: 'frame'
@@ -1061,39 +1028,8 @@
   oral_text: 'main'
   status:   ''
 
-- title: 'Hierarchical Neural Program Synthesis'
-  date: '2023-03-01'
-  imgurl: '/images/projects/hnps.png'
-  imgprop: 'frame'
-  selected: false
-  authors:
-    - name: Linghan Zhong
-      url:  'https://thoughtp0lice.github.io/'
-    - name: Ryan Lindeborg
-      url:  'https://www.ryanlindeborg.com/'
-    - name: Jesse Zhang
-      url:  'https://jesbu1.github.io/'
-    - name: Joseph J. Lim
-      url:  'https://clvrai.com/web_lim/'
-    - name: Shao-Hua Sun
-      url:  'https://shaohua0116.github.io/'
-      me: true
-  desc: 'Recent works in program synthesis have demonstrated encouraging results in a variety of domains such as string transformation, tensor manipulation, and describing behaviors of embodied agents. Most existing program synthesis methods are designed to synthesize programs from scratch, generating a program token by token, line by line. This fundamentally prevents these methods from scaling up to synthesize programs that are longer or more complex. In this work, we present a scalable program synthesis framework that instead synthesizes a program by hierarchically composing programs.'
-  abstract: 'Recent works in program synthesis have demonstrated encouraging results in a variety of domains such as string transformation, tensor manipulation, and describing behaviors of embodied agents. Most existing program synthesis methods are designed to synthesize programs from scratch, generating a program token by token, line by line. This fundamentally prevents these methods from scaling up to synthesize programs that are longer or more complex. In this work, we present a scalable program synthesis framework that instead synthesizes a program by hierarchically composing programs. The experimental results demonstrate that the proposed framework can synthesize programs that are significantly longer and more complex than the programs considered in prior program synthesis works.'
-  tags:
-    - name: 'Paper'
-      url:  'http://arxiv.org/abs/2303.06018'
-    - name: 'Bibtex'
-      url:  '/bibtex/hnps.txt'
-    - name: 'Project Page'
-      url:  'https://thoughtp0lice.github.io/hnps_web/'
-  publisher:  'arXiv preprint'
-  oral: false
-  oral_text: ''
-  status:   ''
-
 - title: 'Skill-based Meta-Reinforcement Learning'
-  date: '2021-12-01'
+  date: '2022-04-25'
   conferences: ['ICLR 2022']
   imgurl: '/images/projects/simpl.png'
   imgprop: 'frame'
@@ -1126,7 +1062,7 @@
   oral_text: ''
   status:   ''
 - title: 'Learning to Synthesize Programs as Interpretable and Generalizable Policies'
-  date: '2021-08-01'
+  date: '2021-12-06'
   conferences: ['NeurIPS 2021']
   imgurl: '/images/projects/leaps.png'
   imgprop: 'frame'
@@ -1161,7 +1097,7 @@
   status:   ''
     
 - title: 'Generalizable Imitation Learning from Observation via Inferring Goal Proximity'
-  date: '2021-08-01'
+  date: '2021-12-06'
   conferences: ['NeurIPS 2021']
   imgurl: '/images/projects/goal.png'
   imgprop: 'frame'
@@ -1197,7 +1133,7 @@
   status:   ''
 
 - title: 'Program Guided Agent'
-  date: '2020-04-01'
+  date: '2020-04-26'
   conferences: ['ICLR 2020']
   imgurl: '/images/projects/pga.png'
   imgprop: 'frame'
@@ -1226,7 +1162,7 @@
   status:   ''
  
 - title: 'Multimodal Model-Agnostic Meta-Learning via Task-Aware Modulation'
-  date: '2019-12-01'
+  date: '2019-12-08'
   conferences: ['NeurIPS 2019']
   imgurl: '/images/projects/mmaml.png'
   imgprop: 'frame'
@@ -1267,7 +1203,7 @@
   # place:    'in Vancouver, Canada'
  
 - title: 'Feedback Adversarial Learning: Spatial Feedback for Improving Generative Adversarial Networks'
-  date: '2019-06-01'
+  date: '2019-06-16'
   conferences: ['CVPR 2019']
   imgurl: '/images/projects/fal.png'
   imgprop: 'frame'
@@ -1298,7 +1234,7 @@
   # place:    'in Long Beach, California, USA'
  
 - title: 'Composing Complex Skills by Learning Transition Policies'
-  date: '2019-05-01'
+  date: '2019-05-06'
   conferences: ['ICLR 2019']
   imgurl: '/images/projects/transition.png'
   imgprop: 'frame'
@@ -1339,7 +1275,7 @@
   # place:    'in New Orleans, USA'
     
 - title: 'Toward Multimodal Model-Agnostic Meta-Learning'
-  date: '2018-12-01'
+  date: '2018-12-08'
   conferences: ['NeurIPS 2018']
   workshop_paper: true
   imgurl: '/images/projects/mumomaml.png'
@@ -1371,7 +1307,7 @@
   # place:    'in Vancouver, Canada'
       
 - title: 'Multi-view to Novel View: Synthesizing Novel Views with Self-Learned Confidence'
-  date: '2018-09-01'
+  date: '2018-09-08'
   conferences: ['ECCV 2018']
   imgurl: '/images/projects/view.png'
   imgprop: 'frame'
@@ -1408,7 +1344,7 @@
       url:  '/bibtex/multiview.txt'
 
 - title: 'Neural Program Synthesis from Diverse Demonstration Videos'
-  date: '2018-07-01'
+  date: '2018-07-10'
   conferences: ['ICML 2018']
   imgurl: '/images/projects/demo2program.png'
   imgprop: 'frame'
@@ -1470,3 +1406,22 @@
     #       url:  'http://mml.citi.sinica.edu.tw/papers/ICIP_2014_Sun.pdf'
     #     - name: 'Bibtex'
     #       url:  '/bibtex/rain.txt'
+
+
+- title: 'Restoring Noisy Demonstration for Imitation Learning With Diffusion Models'
+  date: '2025-10-01'
+  imgurl: '/images/projects/dmdr.png'
+  imgprop: 'frame'
+  authors:
+    - name: Shang-Fu Chen
+      url: 'https://shangfuchen.github.io/'
+    - name: Co Yong
+      url: 'https://coyoung41.github.io/'
+    - name: Shao-Hua Sun
+      url: 'https://shaohua0116.github.io/'
+      me: true
+  desc: "Imitation learning (IL) aims to learn a policy from expert demonstrations and has been applied to various applications. By learning from the expert policy, IL methods do not require environmental interactions or reward signals. However, most existing IL algorithms assume perfect expert demonstrations, but expert demonstrations often contain imperfections caused by errors from human experts or sensor/control system inaccuracies. To address the above problems, this work proposes a filter-and-restore framework to best leverage expert demonstrations with inherent noise. Our proposed method first filters clean samples from the demonstrations and then learns conditional diffusion models to recover the noisy ones."
+  publisher: 'IEEE Transactions on Neural Networks and Learning Systems, 37(1), 401–413, 2026'
+  tags:
+    - name: 'Paper'
+      url: 'https://arxiv.org/abs/2510.14467'

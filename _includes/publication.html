@@ -1,7 +1,9 @@
 <div class="pub">
+  {% if publication.imgurl and publication.imgurl != empty %}
   <div class="pub-left">
     <img loading="lazy" alt="" class="intro-img {{publication.imgprop}}" src="{{ publication.imgurl | prepend: site.baseurl }}"/>
   </div>
+  {% endif %}
   <div class="pub-right">
     <div class="title">
       {{ publication.title }}

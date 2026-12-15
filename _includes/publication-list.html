@@ -1,5 +1,4 @@
-{% include sort-conference-items.html items=include.publications %}
-{% assign sorted_publications = sorted_conference_items %}
+{% assign sorted_publications = include.publications | sort: 'date' | reverse %}
 {% if include.highlights %}
   {% assign sorted_publications = sorted_publications | where: 'robot_highlight', true %}
 {% endif %}
