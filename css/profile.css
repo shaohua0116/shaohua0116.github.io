@@ -145,7 +145,8 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
   font-size: .81rem;
   line-height: 1.5;
 }
-.news-category--paper, .publication-category--robot-learning, .publisher_oral { background: #f2dcdc; color: var(--cardinal); }
+.news-category--paper, .publication-category--robot-learning { background: #f2dcdc; color: var(--cardinal); }
+.publisher_oral { background: var(--cardinal); color: #fff; }
 .news-category--organization, .publication-category--foundation-models { background: #dfe7f0; color: #2f4d6b; }
 .news-category--talk, .publication-category--reinforcement-learning { background: #e0e9e2; color: #355744; }
 .news-category--workshop-talk, .publication-category--generative-models { background: #eae1ef; color: #60446f; }
