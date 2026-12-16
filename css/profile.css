@@ -71,6 +71,7 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
 .profiles { text-align: center; margin-top: .6rem; }
 .menu-toggle { display: none; }
 @media (min-width: 681px) {
+  #service article { grid-template-columns: 16.1% minmax(0, 1fr); }
   #news article { grid-template-columns: 6rem 7.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline; }
 }
 @media (max-width: 680px) {
@@ -160,6 +161,7 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
 }
 #publication-filter { border: 0; padding: 0; min-inline-size: 0; margin-bottom: 1rem; }
 #publication-filter legend { margin-bottom: .4rem; }
+.publication-category--all { background: #e0e0e0; color: #41444b; }
 .publication-category--robotic-manipulation { background: #f3e0d5; color: #793d24; }
 .publication-category--planning-control { background: #dcebea; color: #295854; }
 .publication-category--imitation-learning { background: #e5e5f3; color: #414675; }

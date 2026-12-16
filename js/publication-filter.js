@@ -1,12 +1,15 @@
 (() => {
   const filter = document.querySelector('#publication-filter');
   const entries = document.querySelectorAll('#publications .pub');
-  const options = Array.from(filter.querySelectorAll('input'));
+  const selectAll = filter.querySelector('#publication-select-all');
+  const options = Array.from(filter.querySelectorAll('input[value]'));
   const empty = document.querySelector('#publication-empty');
 
   function update() {
     const selected = new Set(options.filter(option => option.checked).map(option => option.value));
     const showAll = selected.size === options.length;
+    selectAll.checked = showAll;
+    selectAll.indeterminate = !showAll && selected.size > 0;
     let hasMatches = false;
     for (const entry of entries) {
       entry.hidden = !showAll && !entry.dataset.categories.split('|').some(category => selected.has(category));
@@ -15,7 +18,14 @@
     empty.hidden = hasMatches;
   }
 
-  filter.addEventListener('change', update);
+  filter.addEventListener('change', event => {
+    if (event.target === selectAll) {
+      for (const option of options) {
+        option.checked = selectAll.checked;
+      }
+    }
+    update();
+  });
   filter.addEventListener('click', event => {
     const button = event.target.closest('button[data-only-category]');
     if (!button) return;

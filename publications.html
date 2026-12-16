@@ -12,6 +12,10 @@ noindex: true
   </div>
   <fieldset id="publication-filter" hidden>
     <legend>Filter by research topic</legend>
+    <label class="publication-category publication-category--all">
+      <input type="checkbox" id="publication-select-all" checked>
+      Select all
+    </label>
     {% for category in site.data.publication_categories %}
     <div class="publication-category publication-category--{{ category | slugify }}">
       <label>
