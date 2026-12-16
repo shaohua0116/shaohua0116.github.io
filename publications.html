@@ -10,5 +10,19 @@ noindex: true
     <h1>All publications</h1>
     <a href="{{ '/' | relative_url }}#publications">← Back to Research</a>
   </div>
+  <fieldset id="publication-filter" hidden>
+    <legend>Filter by research topic</legend>
+    {% for category in site.data.publication_categories %}
+    <div class="publication-category publication-category--{{ category | slugify }}">
+      <label>
+        <input type="checkbox" value="{{ category | escape }}" checked>
+        {{ category | escape }}
+      </label>
+      <button type="button" data-only-category="{{ category | escape }}" aria-label="Show only {{ category | escape }}">Only</button>
+    </div>
+    {% endfor %}
+  </fieldset>
+  <p id="publication-empty" role="status" hidden>No publications match the selected topics.</p>
   {% include publication-list.html publications=site.data.publications %}
+  <script src="{{ '/js/publication-filter.js' | relative_url }}" defer></script>
 </section>

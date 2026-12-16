@@ -139,14 +139,32 @@ summary { cursor: pointer; color: var(--cardinal); font-weight: 600; padding: .3
 
 
 .news-category { justify-self: start; }
-.news-category, .publisher_oral {
+.news-category, .publisher_oral, .publication-category {
   padding: .066825rem .55rem;
   border-radius: 6px;
   font-size: .81rem;
   line-height: 1.5;
 }
-.news-category--paper, .publisher_oral { background: #f2dcdc; color: var(--cardinal); }
-.news-category--organization { background: #dfe7f0; color: #2f4d6b; }
-.news-category--talk { background: #e0e9e2; color: #355744; }
-.news-category--workshop-talk { background: #eae1ef; color: #60446f; }
-.news-category--tutorial { background: #eee5d7; color: #654b2c; }
+.news-category--paper, .publication-category--robot-learning, .publisher_oral { background: #f2dcdc; color: var(--cardinal); }
+.news-category--organization, .publication-category--foundation-models { background: #dfe7f0; color: #2f4d6b; }
+.news-category--talk, .publication-category--reinforcement-learning { background: #e0e9e2; color: #355744; }
+.news-category--workshop-talk, .publication-category--generative-models { background: #eae1ef; color: #60446f; }
+.news-category--tutorial, .publication-category--program-synthesis { background: #eee5d7; color: #654b2c; }
+
+.publication-categories, #publication-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-block: .35rem;
+}
+#publication-filter { border: 0; padding: 0; min-inline-size: 0; margin-bottom: 1rem; }
+#publication-filter legend { margin-bottom: .4rem; }
+.publication-category--robotic-manipulation { background: #f3e0d5; color: #793d24; }
+.publication-category--planning-control { background: #dcebea; color: #295854; }
+.publication-category--imitation-learning { background: #e5e5f3; color: #414675; }
+.publication-category--multimodal-learning { background: #eeeacb; color: #5c521f; }
+#publication-filter .publication-category { display: inline-flex; align-items: center; gap: .5rem; }
+#publication-filter button { border: 0; border-inline-start: 1px solid currentColor; padding: 0 0 0 .5rem; background: transparent; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+#publication-filter label { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer; }
+#publication-filter input { margin: 0; accent-color: var(--cardinal); }
+#publications [hidden] { display: none; }

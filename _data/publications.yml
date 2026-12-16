@@ -3,6 +3,7 @@
 # For other publications, use the chosen publication date, with day 01 for month-only dates.
 # For conference papers, list conference editions under conferences and set workshop_paper for workshop papers.
 - title: 'Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents'
+  categories: ["Foundation Models", "Multimodal Learning"]
   date: '2027-02-16'
   conferences: ['AAAI 2027']
   imgurl: '/images/projects/teaching_monster.png'
@@ -55,6 +56,7 @@
   publisher: 'AAAI Conference on Artificial Intelligence (AAAI) 2027, AI for Social Impact Special Track'
 
 - title: 'Joint Optimization of Tool Creation and Use for Large Language Model Agents'
+  categories: ["Reinforcement Learning", "Program Synthesis", "Foundation Models"]
   date: '2026-12-06'
   conferences: ['NeurIPS 2026']
   imgurl: '/images/projects/smith.png'
@@ -89,6 +91,7 @@
   publisher: 'Neural Information Processing Systems (NeurIPS) 2026'
 
 - title: 'PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration'
+  categories: ["Robotic Manipulation", "Foundation Models", "Robot Learning"]
   robot_highlight: true
   date: '2026-12-12'
   conferences: ['NeurIPS 2026', 'CoRL 2026']
@@ -138,6 +141,7 @@
   publisher: '8th Robot Learning Workshop at NeurIPS 2026 and Workshop on Agentic Robotics at CoRL 2026'
 
 - title: 'Less Tuning, Better Planning: Simplifying Offline Model-Based Planning'
+  categories: ["Reinforcement Learning", "Planning & Control"]
   robot_highlight: true
   date: '2026-07-11'
   conferences: ['ICML 2026']
@@ -176,6 +180,7 @@
   oral_text: 'Spotlight'
 
 - title: 'CooT 🐦: Learning to Coordinate In-Context with Coordination Transformers'
+  categories: ["Imitation Learning", "Reinforcement Learning"]
   robot_highlight: true
   date: '2026-07-06'
   conferences: ['ICML 2026']
@@ -209,6 +214,7 @@
   status:   ''
 
 - title: 'SAD-Flower: Flow Matching for Safe, Admissible, and Dynamically Consistent Planning'
+  categories: ["Generative Models", "Planning & Control"]
   date: '2026-07-06'
   conferences: ['ICML 2026']
   imgurl: '/images/projects/sadflower.png'
@@ -246,6 +252,7 @@
   status:   ''
 
 - title: 'Game-Time: Evaluating Temporal Dynamics in Spoken Language Models'
+  categories: ["Foundation Models", "Multimodal Learning"]
   date: '2026-05-04'
   conferences: ['ICASSP 2026']
   imgurl: '/images/projects/game_time.png'
@@ -290,6 +297,7 @@
   status:   ''
 
 - title: 'Adaptive Helpfulness–Harmlessness Alignment with Preference Vectors'
+  categories: ["Foundation Models"]
   date: '2026-03-24'
   conferences: ['EACL 2026']
   imgurl: '/images/projects/preference_vector.png'
@@ -330,6 +338,7 @@
   status:   ''
 
 - title: 'Rethinking Creativity Evaluation: A Critical Analysis of Existing Creativity Evaluations'
+  categories: ["Foundation Models"]
   date: '2026-03-24'
   conferences: ['EACL 2026']
   imgurl: '/images/projects/creativity_eval.png'
@@ -362,6 +371,7 @@
   status:   ''
 
 - title: 'BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation'
+  categories: ["Foundation Models"]
   date: '2026-03-24'
   conferences: ['EACL 2026']
   imgurl: '/images/projects/billy.png'
@@ -394,6 +404,7 @@
   status:   ''
 
 - title: 'Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning'
+  categories: ["Foundation Models"]
   date: '2025-12-02'
   conferences: ['NeurIPS 2025']
   imgurl: '/images/projects/stm.png'
@@ -428,6 +439,7 @@
   status:   ''
 
 - title: 'Implicit State Estimation via Video Replanning'
+  categories: ["Robot Learning", "Robotic Manipulation", "Planning & Control"]
   date: '2025-07-19'
   conferences: ['ICML 2025']
   workshop_paper: true
@@ -462,6 +474,7 @@
   status:   ''
 
 - title: 'Action-Constrained Imitation Learning'
+  categories: ["Imitation Learning", "Reinforcement Learning"]
   date: '2025-07-13'
   conferences: ['ICML 2025']
   imgurl: '/images/projects/acil.png'
@@ -495,6 +508,7 @@
   status:   ''
 
 - title: 'SimTube: Generating Simulated Video Comments through Multimodal AI and User Personas'
+  categories: ["Foundation Models", "Multimodal Learning"]
   date: '2025-03-24'
   conferences: ['IUI 2025']
   imgurl: '/images/projects/simtube.png'
@@ -530,6 +544,7 @@
   status:   ''
 
 - title: 'Synthesizing Programmatic Reinforcement Learning Policies with Large Language Model Guided Search'
+  categories: ["Reinforcement Learning", "Program Synthesis", "Foundation Models"]
   date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/llmgs.png'
@@ -560,6 +575,7 @@
   status:   ''
 
 - title: 'HERO: Human-Feedback Efficient Reinforcement Learning for Online Diffusion Model Finetuning'
+  categories: ["Reinforcement Learning", "Generative Models", "Foundation Models"]
   date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/hero.png'
@@ -603,6 +619,7 @@
   status:   ''
 
 - title: 'Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs'
+  categories: ["Reinforcement Learning", "Planning & Control"]
   date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/aram.png'
@@ -628,6 +645,7 @@
   status:   ''
 
 - title: 'QMP: Q-switch Mixture of Policies for Multi-Task Behavior Sharing'
+  categories: ["Reinforcement Learning"]
   date: '2025-04-24'
   conferences: ['ICLR 2025']
   imgurl: '/images/projects/qmp.png'
@@ -660,6 +678,7 @@
   status:   ''
 
 - title: 'Hierarchical Programmatic Option Framework'
+  categories: ["Reinforcement Learning", "Program Synthesis"]
   date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/hipo.png'
@@ -691,6 +710,7 @@
   status:   ''
 
 - title: 'Diffusion Imitation from Observation'
+  categories: ["Reinforcement Learning", "Generative Models", "Imitation Learning"]
   date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/difo.png'
@@ -722,6 +742,7 @@
   status:   ''
 
 - title: 'Diffusion-Reward Adversarial Imitation Learning'
+  categories: ["Reinforcement Learning", "Generative Models", "Imitation Learning"]
   date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/drail.png'
@@ -759,6 +780,7 @@
   status:   ''
 
 - title: 'REBORN: Reinforcement-Learned Boundary Segmentation with Iterative Training for Unsupervised ASR'
+  categories: ["Reinforcement Learning"]
   date: '2024-12-09'
   conferences: ['NeurIPS 2024']
   imgurl: '/images/projects/reborn.png'
@@ -792,6 +814,7 @@
   status:   ''
     
 - title: 'LLM Discussion: Enhancing the Creativity of Large Language Models via Discussion Framework and Role-Play'
+  categories: ["Foundation Models"]
   date: '2024-10-07'
   conferences: ['COLM 2024']
   imgurl: '/images/projects/llm_discussion.png'
@@ -823,6 +846,7 @@
   status:   ''
 
 - title: 'Diffusion Model-Augmented Behavioral Cloning'
+  categories: ["Reinforcement Learning", "Generative Models", "Imitation Learning"]
   robot_highlight: true
   date: '2024-07-21'
   conferences: ['ICML 2024']
@@ -858,6 +882,7 @@
   status:   ''
 
 - title: 'Learning to Act from Actionless Videos through Dense Correspondences'
+  categories: ["Robot Learning", "Robotic Manipulation", "Imitation Learning", "Planning & Control"]
   robot_highlight: true
   date: '2024-05-07'
   conferences: ['ICLR 2024']
@@ -891,6 +916,7 @@
   status:   ''
 
 - title: 'Integrating Planning and Deep Reinforcement Learning via Automatic Induction of Task Substructures'
+  categories: ["Reinforcement Learning", "Planning & Control"]
   date: '2024-05-07'
   conferences: ['ICLR 2024']
   imgurl: '/images/projects/planning_drl.png'
@@ -919,6 +945,7 @@
   status:   ''  
 
 - title: 'Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance'
+  categories: ["Robot Learning", "Robotic Manipulation", "Reinforcement Learning", "Foundation Models"]
   date: '2023-11-06'
   conferences: ['CoRL 2023']
   imgurl: '/images/projects/boss.gif'
@@ -957,6 +984,7 @@
   status:   ''
 
 - title: 'Hierarchical Programmatic Reinforcement Learning via Learning to Compose Programs'
+  categories: ["Reinforcement Learning", "Program Synthesis"]
   date: '2023-07-23'
   conferences: ['ICML 2023']
   imgurl: '/images/projects/hprl.png'
@@ -995,6 +1023,7 @@
   status:   ''
 
 - title: 'Location-Aware Visual Question Generation with Lightweight Models'
+  categories: ["Foundation Models", "Multimodal Learning"]
   date: '2023-12-06'
   conferences: ['EMNLP 2023']
   imgurl: '/images/projects/locavqg.png'
@@ -1029,6 +1058,7 @@
   status:   ''
 
 - title: 'Skill-based Meta-Reinforcement Learning'
+  categories: ["Reinforcement Learning"]
   date: '2022-04-25'
   conferences: ['ICLR 2022']
   imgurl: '/images/projects/simpl.png'
@@ -1062,6 +1092,7 @@
   oral_text: ''
   status:   ''
 - title: 'Learning to Synthesize Programs as Interpretable and Generalizable Policies'
+  categories: ["Reinforcement Learning", "Program Synthesis"]
   date: '2021-12-06'
   conferences: ['NeurIPS 2021']
   imgurl: '/images/projects/leaps.png'
@@ -1097,6 +1128,7 @@
   status:   ''
     
 - title: 'Generalizable Imitation Learning from Observation via Inferring Goal Proximity'
+  categories: ["Reinforcement Learning", "Imitation Learning"]
   date: '2021-12-06'
   conferences: ['NeurIPS 2021']
   imgurl: '/images/projects/goal.png'
@@ -1133,6 +1165,7 @@
   status:   ''
 
 - title: 'Program Guided Agent'
+  categories: ["Planning & Control", "Program Synthesis"]
   date: '2020-04-26'
   conferences: ['ICLR 2020']
   imgurl: '/images/projects/pga.png'
@@ -1162,6 +1195,7 @@
   status:   ''
  
 - title: 'Multimodal Model-Agnostic Meta-Learning via Task-Aware Modulation'
+  categories: ["Multimodal Learning"]
   date: '2019-12-08'
   conferences: ['NeurIPS 2019']
   imgurl: '/images/projects/mmaml.png'
@@ -1203,6 +1237,7 @@
   # place:    'in Vancouver, Canada'
  
 - title: 'Feedback Adversarial Learning: Spatial Feedback for Improving Generative Adversarial Networks'
+  categories: ["Generative Models"]
   date: '2019-06-16'
   conferences: ['CVPR 2019']
   imgurl: '/images/projects/fal.png'
@@ -1234,6 +1269,7 @@
   # place:    'in Long Beach, California, USA'
  
 - title: 'Composing Complex Skills by Learning Transition Policies'
+  categories: ["Reinforcement Learning"]
   date: '2019-05-06'
   conferences: ['ICLR 2019']
   imgurl: '/images/projects/transition.png'
@@ -1275,6 +1311,7 @@
   # place:    'in New Orleans, USA'
     
 - title: 'Toward Multimodal Model-Agnostic Meta-Learning'
+  categories: ["Multimodal Learning"]
   date: '2018-12-08'
   conferences: ['NeurIPS 2018']
   workshop_paper: true
@@ -1307,6 +1344,7 @@
   # place:    'in Vancouver, Canada'
       
 - title: 'Multi-view to Novel View: Synthesizing Novel Views with Self-Learned Confidence'
+  categories: ["Generative Models"]
   date: '2018-09-08'
   conferences: ['ECCV 2018']
   imgurl: '/images/projects/view.png'
@@ -1344,6 +1382,7 @@
       url:  '/bibtex/multiview.txt'
 
 - title: 'Neural Program Synthesis from Diverse Demonstration Videos'
+  categories: ["Program Synthesis", "Imitation Learning"]
   date: '2018-07-10'
   conferences: ['ICML 2018']
   imgurl: '/images/projects/demo2program.png'
@@ -1409,6 +1448,7 @@
 
 
 - title: 'Restoring Noisy Demonstration for Imitation Learning With Diffusion Models'
+  categories: ["Generative Models", "Imitation Learning", "Reinforcement Learning"]
   date: '2025-10-01'
   imgurl: '/images/projects/dmdr.png'
   imgprop: 'frame'

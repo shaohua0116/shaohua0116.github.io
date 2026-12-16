@@ -1,4 +1,4 @@
-<div class="pub">
+<div class="pub" data-categories="{{ publication.categories | join: '|' | escape }}">
   {% if publication.imgurl and publication.imgurl != empty %}
   <div class="pub-left">
     <img loading="lazy" alt="" class="intro-img {{publication.imgprop}}" src="{{ publication.imgurl | prepend: site.baseurl }}"/>
@@ -43,6 +43,13 @@
     </div>
     {% endif %}
 
+    {% if publication.categories.size > 0 %}
+    <div class="publication-categories">
+      {% for category in publication.categories %}
+      <span class="publication-category publication-category--{{ category | slugify }}">{{ category | escape }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
     {% include publication-description.html %}
 
     <div class="publish">
