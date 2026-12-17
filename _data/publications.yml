@@ -2,36 +2,22 @@
 # Use the workshop date for workshop papers (latest listed workshop if there are several).
 # For other publications, use the chosen publication date, with day 01 for month-only dates.
 # For conference papers, list conference editions under conferences and set workshop_paper for workshop papers.
-# Same-date entries are listed in reverse display order by publication-list.html.
-- title: "A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic"
-  categories: ["Foundation Models"]
+# Keep same-date entries in their intended display order.
+- title: "Less Tuning, Better Planning: Simplifying Offline Reinforcement Learning via Planning"
+  categories: ["Reinforcement Learning","Planning & Control"]
   date: "2027-04-26"
   conferences: ['ICLR 2027']
   authors:
-    - name: "Sin-Han Yang"
-    - name: "Shih-Cheng Huang"
-    - name: "Chieh-Yen Lin"
-    - name: "Yun-Nung Chen"
-    - name: "Shao-Hua Sun"
-      me: true
-    - name: "Hung-yi Lee"
-  publisher: "International Conference on Learning Representations (ICLR) 2027"
-  tags:
-    - name: "Paper"
-      url: "https://arxiv.org/abs/2610.07990"
-
-- title: "PRISM: A Geometric Risk Bound for Decomposing Drift into Scale, Shape, and Head"
-  categories: ["Foundation Models"]
-  date: "2027-04-26"
-  conferences: ['ICLR 2027']
-  authors:
-    - name: "Chieh-Yen Lin"
+    - name: "Co Yong"
+    - name: "Chan-Hung Yu"
     - name: "Shao-Hua Sun"
       me: true
   publisher: "International Conference on Learning Representations (ICLR) 2027"
   tags:
     - name: "Paper"
-      url: "https://arxiv.org/abs/2605.11608"
+      url: "https://openreview.net/forum?id=su2U0XecdI"
+    - name: "Project Page"
+      url: "https://coyoung41.github.io/publications/01_SHARP/"
 
 - title: "αTransfer: Coefficient Transfer for Efficient Model Merging"
   categories: ["Foundation Models"]
@@ -50,21 +36,35 @@
     - name: "Paper"
       url: "https://arxiv.org/abs/2610.07819"
 
-- title: "Less Tuning, Better Planning: Simplifying Offline Reinforcement Learning via Planning"
-  categories: ["Reinforcement Learning","Planning & Control"]
+- title: "PRISM: A Geometric Risk Bound for Decomposing Drift into Scale, Shape, and Head"
+  categories: ["Foundation Models"]
   date: "2027-04-26"
   conferences: ['ICLR 2027']
   authors:
-    - name: "Co Yong"
-    - name: "Chan-Hung Yu"
+    - name: "Chieh-Yen Lin"
     - name: "Shao-Hua Sun"
       me: true
   publisher: "International Conference on Learning Representations (ICLR) 2027"
   tags:
     - name: "Paper"
-      url: "https://openreview.net/forum?id=su2U0XecdI"
-    - name: "Project Page"
-      url: "https://coyoung41.github.io/publications/01_SHARP/"
+      url: "https://arxiv.org/abs/2605.11608"
+
+- title: "A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic"
+  categories: ["Foundation Models"]
+  date: "2027-04-26"
+  conferences: ['ICLR 2027']
+  authors:
+    - name: "Sin-Han Yang"
+    - name: "Shih-Cheng Huang"
+    - name: "Chieh-Yen Lin"
+    - name: "Yun-Nung Chen"
+    - name: "Shao-Hua Sun"
+      me: true
+    - name: "Hung-yi Lee"
+  publisher: "International Conference on Learning Representations (ICLR) 2027"
+  tags:
+    - name: "Paper"
+      url: "https://arxiv.org/abs/2610.07990"
 
 - title: 'Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents'
   categories: ["Foundation Models", "Multimodal Learning"]

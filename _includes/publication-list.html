@@ -1,4 +1,8 @@
-{% assign sorted_publications = include.publications | sort: 'date' | reverse %}
+{% assign date_groups = include.publications | group_by: 'date' | sort: 'name' | reverse %}
+{% assign sorted_publications = '' | split: ',' %}
+{% for group in date_groups %}
+  {% assign sorted_publications = sorted_publications | concat: group.items %}
+{% endfor %}
 {% if include.highlights %}
   {% assign sorted_publications = sorted_publications | where: 'robot_highlight', true %}
 {% endif %}
