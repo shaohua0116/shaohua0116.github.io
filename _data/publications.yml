@@ -8,6 +8,7 @@
   date: "2027-04-26"
   conferences: ['ICLR 2027']
   imgurl: '/images/projects/sharp_bc.png'
+  robot_highlight: true
   imgprop: 'frame'
   authors:
     - name: "Co Yong"
