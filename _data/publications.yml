@@ -7,64 +7,96 @@
   categories: ["Reinforcement Learning","Planning & Control"]
   date: "2027-04-26"
   conferences: ['ICLR 2027']
+  imgurl: '/images/projects/sharp_bc.png'
+  imgprop: 'frame'
   authors:
     - name: "Co Yong"
+      url: 'https://coyoung41.github.io/'
     - name: "Chan-Hung Yu"
+      url: 'https://chanhungyu.github.io/'
+    - name: "Hsin-Hui Yang"
     - name: "Shao-Hua Sun"
+      url: 'https://shaohua0116.github.io/'
       me: true
   publisher: "International Conference on Learning Representations (ICLR) 2027"
   tags:
     - name: "Paper"
       url: "https://openreview.net/forum?id=su2U0XecdI"
-    - name: "Project Page"
-      url: "https://coyoung41.github.io/publications/01_SHARP/"
-
-- title: "αTransfer: Coefficient Transfer for Efficient Model Merging"
-  categories: ["Foundation Models"]
-  date: "2027-04-26"
-  conferences: ['ICLR 2027']
-  authors:
-    - name: "Shih-Cheng Huang"
-    - name: "Zhi Rui Tam"
-    - name: "Chieh-Yen Lin"
-    - name: "Yun-Nung Chen"
-    - name: "Hung-yi Lee"
-    - name: "Shao-Hua Sun"
-      me: true
-  publisher: "International Conference on Learning Representations (ICLR) 2027"
-  tags:
-    - name: "Paper"
-      url: "https://arxiv.org/abs/2610.07819"
+    - name: 'Bibtex'
+      url: '/bibtex/sharp_bc.txt'
 
 - title: "PRISM: A Geometric Risk Bound for Decomposing Drift into Scale, Shape, and Head"
   categories: ["Foundation Models"]
   date: "2027-04-26"
   conferences: ['ICLR 2027']
+  imgurl: '/images/projects/prism.png'
+  imgprop: 'frame'
   authors:
     - name: "Chieh-Yen Lin"
+      url: 'https://scholar.google.com/citations?user=-4rvt4AAAAAJ'
     - name: "Shao-Hua Sun"
+      url: 'https://shaohua0116.github.io/'
       me: true
   publisher: "International Conference on Learning Representations (ICLR) 2027"
   tags:
     - name: "Paper"
       url: "https://arxiv.org/abs/2605.11608"
+    - name: 'Bibtex'
+      url: '/bibtex/prism.txt'
 
 - title: "A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic"
   categories: ["Foundation Models"]
   date: "2027-04-26"
   conferences: ['ICLR 2027']
+  imgurl: '/images/projects/broader.png'
+  imgprop: 'frame'
   authors:
     - name: "Sin-Han Yang"
+      url: 'https://tw.linkedin.com/in/sinhanyang'
     - name: "Shih-Cheng Huang"
+      url: 'https://tw.linkedin.com/in/andyh0913/zh-tw'
     - name: "Chieh-Yen Lin"
+      url: 'https://scholar.google.com/citations?user=-4rvt4AAAAAJ'
     - name: "Yun-Nung Chen"
+      url: 'https://www.csie.ntu.edu.tw/~yvchen/'
     - name: "Shao-Hua Sun"
+      url: 'https://shaohua0116.github.io/'
       me: true
     - name: "Hung-yi Lee"
+      url: 'https://speech.ee.ntu.edu.tw/~hylee/index.php'
   publisher: "International Conference on Learning Representations (ICLR) 2027"
   tags:
     - name: "Paper"
       url: "https://arxiv.org/abs/2610.07990"
+    - name: 'Bibtex'
+      url: '/bibtex/broader.txt'
+
+- title: "αTransfer: Coefficient Transfer for Efficient Model Merging"
+  categories: ["Foundation Models"]
+  date: "2027-04-26"
+  conferences: ['ICLR 2027']
+  imgurl: '/images/projects/alpha_transfer.png'
+  imgprop: 'frame'
+  authors:
+    - name: "Shih-Cheng Huang"
+      url: 'https://tw.linkedin.com/in/andyh0913/zh-tw'
+    - name: "Zhi Rui Tam"
+      url: 'https://zrt.wtf/'
+    - name: "Chieh-Yen Lin"
+      url: 'https://scholar.google.com/citations?user=-4rvt4AAAAAJ'
+    - name: "Yun-Nung Chen"
+      url: 'https://www.csie.ntu.edu.tw/~yvchen/'
+    - name: "Hung-yi Lee"
+      url: 'https://speech.ee.ntu.edu.tw/~hylee/index.php'
+    - name: "Shao-Hua Sun"
+      url: 'https://shaohua0116.github.io/'
+      me: true
+  publisher: "International Conference on Learning Representations (ICLR) 2027"
+  tags:
+    - name: "Paper"
+      url: "https://arxiv.org/abs/2610.07819"
+    - name: 'Bibtex'
+      url: '/bibtex/alpha_transfer.txt'
 
 - title: 'Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents'
   categories: ["Foundation Models", "Multimodal Learning"]
@@ -203,45 +235,6 @@
     - name: 'Bibtex'
       url: '/bibtex/physcap.txt'
   publisher: '8th Robot Learning Workshop at NeurIPS 2026 and Workshop on Agentic Robotics at CoRL 2026'
-
-- title: 'Less Tuning, Better Planning: Simplifying Offline Model-Based Planning'
-  categories: ["Reinforcement Learning", "Planning & Control"]
-  robot_highlight: true
-  date: '2026-07-11'
-  conferences: ['ICML 2026']
-  workshop_paper: true
-  imgurl: '/images/projects/sharp.png'
-  imgprop: 'frame'
-  authors:
-    - name: Co Yong
-      url: 'https://coyoung41.github.io/'
-      equal_contribution: true
-    - name: Chan-Hung Yu
-      url: 'https://chanhungyu.github.io/'
-      equal_contribution: true
-    - name: Shao-Hua Sun
-      url: 'https://shaohua0116.github.io/'
-      me: true
-  desc: >-
-    Offline model-based planning lets a policy adapt at test time, but its performance can depend on a planning horizon tuned through online evaluation.
-    SHARP estimates model uncertainty with an ensemble of learned dynamics models and combines predicted returns across multiple rollout lengths.
-    It gives more weight to horizons where the models agree, so the effective horizon varies with the current state.
-    SHARP-BC uses a simple behavior cloning policy to propose candidate actions, avoiding the need to train a more elaborate offline policy for that role.
-    Across the evaluated tasks and datasets, SHARP-BC outperforms existing baselines with less online hyperparameter tuning.
-  tags:
-    - name: 'Paper'
-      url: 'https://openreview.net/pdf?id=EumxjaTQ8F'
-    - name: 'Project Page'
-      url: 'https://coyoung41.github.io/publications/01_SHARP/'
-    - name: 'OpenReview'
-      url: 'https://openreview.net/forum?id=EumxjaTQ8F'
-    - name: 'Workshop'
-      url: 'https://decision-making-offline2online-icml2026.github.io/'
-    - name: 'Bibtex'
-      url: '/bibtex/sharp.txt'
-  publisher: 'ICML 2026 Workshop on Decision-Making from Offline Datasets to Online Adaptation (DEMO)'
-  oral: true
-  oral_text: 'Spotlight'
 
 - title: 'CooT 🐦: Learning to Coordinate In-Context with Coordination Transformers'
   categories: ["Imitation Learning", "Reinforcement Learning"]
@@ -1529,3 +1522,5 @@
   tags:
     - name: 'Paper'
       url: 'https://arxiv.org/abs/2510.14467'
+    - name: 'Bibtex'
+      url: '/bibtex/dmdr.txt'

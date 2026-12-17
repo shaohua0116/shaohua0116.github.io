@@ -1,7 +1,6 @@
 @inproceedings{yong2026lesstuning,
   title     = {Less Tuning, Better Planning: Simplifying Offline Model-Based Planning},
   author    = {Co Yong and Chan-Hung Yu and Shao-Hua Sun},
-  booktitle = {ICML 2026 Workshop on Decision-Making from Offline Datasets to Online Adaptation: Black-Box Optimization to Reinforcement Learning},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=EumxjaTQ8F}
+  booktitle = {Workshop on Decision-Making from Offline Datasets to Online Adaptation: Black-Box Optimization to Reinforcement Learning at the International Conference on Machine Learning},
+  year      = {2026}
 }

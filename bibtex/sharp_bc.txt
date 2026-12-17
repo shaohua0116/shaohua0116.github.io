@@ -1,0 +1,6 @@
+@inproceedings{yong2027lesstuning,
+  title     = {Less Tuning, Better Planning: Simplifying Offline Reinforcement Learning via Planning},
+  author    = {Co Yong and Chan-Hung Yu and Hsin-Hui Yang and Shao-Hua Sun},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}

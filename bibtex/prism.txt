@@ -1,0 +1,6 @@
+@inproceedings{lin2027prism,
+  title         = {{PRISM}: A Geometric Risk Bound for Decomposing Drift into Scale, Shape, and Head},
+  author        = {Chieh-Yen Lin and Shao-Hua Sun},
+  booktitle     = {International Conference on Learning Representations},
+  year          = {2027}
+}

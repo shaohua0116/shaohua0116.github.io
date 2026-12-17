@@ -5,9 +5,6 @@
                    Dong, Jia-Kai and Cheng, An-Yu and Huang, Yu-Han and Ieong, Lok-Lam and
                    Chen, Kuan-Yu and Tchouang, Ming-Douo and Sun, Shao-Hua and Lin, Che and
                    Ding, Jian-Jiun and Lee, Hung-yi},
-  booktitle     = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), AI for Social Impact Special Track},
-  year          = {2027},
-  eprint        = {2608.08852},
-  archivePrefix = {arXiv},
-  url           = {https://arxiv.org/abs/2608.08852}
+  booktitle     = {Proceedings of the Association for the Advancement of Artificial Intelligence Conference on Artificial Intelligence, Artificial Intelligence for Social Impact Special Track},
+  year          = {2027}
 }

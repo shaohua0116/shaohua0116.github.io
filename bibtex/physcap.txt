@@ -1,8 +1,8 @@
-@article{lin2026physcap,
-  title   = {{PhysCaP}: Grounding Code-as-Policy Agent with Physics-Informed Exploration},
-  author  = {Lin, Chen-Yu and Chen, Jing-Wen and Chang, Hsueh-En and Chen, Hung-An and
+@inproceedings{lin2026physcap,
+  title     = {{PhysCaP}: Grounding Code-as-Policy Agent with Physics-Informed Exploration},
+  author    = {Lin, Chen-Yu and Chen, Jing-Wen and Chang, Hsueh-En and Chen, Hung-An and
              Chang, Sheng-Hsun and Huang, Chi-Pin and Yang, Fu-En and Chen, Min-Hung and
              Chen, Yi-Ting and Wang, Yu-Chiang Frank and Sun, Shao-Hua},
-  journal = {arXiv preprint arXiv:2608.21031},
-  year    = {2026}
+  booktitle = {Robot Learning Workshop at Neural Information Processing Systems and Workshop on Agentic Robotics at the Conference on Robot Learning},
+  year      = {2026}
 }

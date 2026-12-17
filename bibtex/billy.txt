@@ -3,5 +3,5 @@
 }},
   author={Pai, Tsung-Min and Wang, Jui-I and Lu, Li-Chun and Sun, Shao-Hua and Lee, Hung-Yi and Chang, Kai-Wei},
   booktitle={Conference of the European Chapter of the Association for Computational Linguistics},
-  year={2026},
+  year={2026}
 }
