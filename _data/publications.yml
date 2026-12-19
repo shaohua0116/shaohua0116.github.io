@@ -11,10 +11,12 @@
   robot_highlight: true
   imgprop: 'frame'
   authors:
-    - name: "Co Yong"
-      url: 'https://coyoung41.github.io/'
     - name: "Chan-Hung Yu"
+      equal_contribution: true
       url: 'https://chanhungyu.github.io/'
+    - name: "Co Yong"
+      equal_contribution: true
+      url: 'https://coyoung41.github.io/'
     - name: "Hsin-Hui Yang"
     - name: "Shao-Hua Sun"
       url: 'https://shaohua0116.github.io/'
@@ -53,17 +55,22 @@
   imgprop: 'frame'
   authors:
     - name: "Sin-Han Yang"
+      equal_contribution: true
       url: 'https://tw.linkedin.com/in/sinhanyang'
     - name: "Shih-Cheng Huang"
+      equal_contribution: true
       url: 'https://tw.linkedin.com/in/andyh0913/zh-tw'
     - name: "Chieh-Yen Lin"
       url: 'https://scholar.google.com/citations?user=-4rvt4AAAAAJ'
     - name: "Yun-Nung Chen"
+      equal_advisory_contribution: true
       url: 'https://www.csie.ntu.edu.tw/~yvchen/'
     - name: "Shao-Hua Sun"
+      equal_advisory_contribution: true
       url: 'https://shaohua0116.github.io/'
       me: true
     - name: "Hung-yi Lee"
+      equal_advisory_contribution: true
       url: 'https://speech.ee.ntu.edu.tw/~hylee/index.php'
   publisher: "International Conference on Learning Representations (ICLR) 2027"
   tags:
@@ -80,8 +87,10 @@
   imgprop: 'frame'
   authors:
     - name: "Shih-Cheng Huang"
+      equal_contribution: true
       url: 'https://tw.linkedin.com/in/andyh0913/zh-tw'
     - name: "Zhi Rui Tam"
+      equal_contribution: true
       url: 'https://zrt.wtf/'
     - name: "Chieh-Yen Lin"
       url: 'https://scholar.google.com/citations?user=-4rvt4AAAAAJ'
@@ -109,14 +118,22 @@
     - name: Yi-Cheng Lin
       url: 'https://dlion168.github.io/'
     - name: Yu-Kai Guo
+      equal_contribution: true
       url: 'https://guoyukai-samuel.github.io/taigi-speech/'
     - name: Szu-Chi Chen
+      equal_contribution: true
     - name: Bo-Han Feng
+      equal_contribution: true
     - name: Yun-Man Hsu
+      equal_contribution: true
     - name: Hsiang Hsieh
+      equal_contribution: true
     - name: Yu-Jung Lin
+      equal_contribution: true
     - name: Yue-Ling Wu
+      equal_contribution: true
     - name: Jia-Kai Dong
+      equal_contribution: true
       url: 'https://snooow1029.github.io/'
     - name: An-Yu Cheng
     - name: Yu-Han Huang
@@ -153,7 +170,7 @@
   publisher: 'AAAI Conference on Artificial Intelligence (AAAI) 2027, AI for Social Impact Special Track'
 
 - title: "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation"
-  categories: ["Robot Learning", "Robotic Manipulation", "Imitation Learning", "Foundation Models"]
+  categories: ["Robot Learning", "Robotic Manipulation", "Foundation Models"]
   date: "2027-01-01" # Year-only preprint sorting date
   imgurl: '/images/projects/tsaf.gif'
   pinned: true
@@ -513,9 +530,11 @@
     - name: Yun-Nung Chen 
       url:  'https://www.csie.ntu.edu.tw/~yvchen/'
     - name: Shao-Hua Sun
+      equal_advisory_contribution: true
       url:  'https://shaohua0116.github.io/'
       me: true
     - name: Hung-Yi Lee
+      equal_advisory_contribution: true
       url:  'https://speech.ee.ntu.edu.tw/~hylee/index.php'
   desc: 'This paper presents a systematic analysis revealing that fine-tuning with LLM-generated data not only improves target task performance but also reduces non-target task degradation compared to fine-tuning with ground truth data. Through analyzing the data sequence in tasks of various domains, we demonstrate that this enhancement of non-target task robustness stems from the reduction of high perplexity tokens found in LLM-generated sequences. To the best of our knowledge, this is the first work to provide an empirical explanation based on token perplexity reduction to mitigate catastrophic forgetting in LLMs after fine-tuning, offering valuable insights for developing more robust fine-tuning strategies.'
   abstract: 'Maintaining consistent model performance across domains is a fundamental challenge in machine learning. While recent work has explored using LLM-generated data for fine-tuning, its impact on cross-domain generalization remains poorly understood. This paper presents a systematic analysis revealing that fine-tuning with LLM-generated data not only improves target task performance but also reduces non-target task degradation compared to fine-tuning with ground truth data. Through analyzing the data sequence in tasks of various domains, we demonstrate that this enhancement of non-target task robustness stems from the reduction of high perplexity tokens found in LLM-generated sequences. Following our findings, we showed that masking high perplexity tokens in ground truth training data achieves similar non-target task performance preservation, comparable to using LLM-generated data. Extensive experiments across different model families and scales, including Gemma 2 IT 2B, Llama 3 8B Instruct, and 3 additional models, agree with our findings. To the best of our knowledge, this is the first work to provide an empirical explanation based on token perplexity reduction to mitigate catastrophic forgetting in LLMs after fine-tuning, offering valuable insights for developing more robust fine-tuning strategies.'
@@ -744,8 +763,10 @@
   selected: true
   authors:
     - name: Grace Zhang
+      equal_contribution: true
       url: 'https://gracehzhang.github.io/'
     - name: Ayush Jain
+      equal_contribution: true
       url:  'https://ayushj240.github.io/'
     - name: Injune Hwang
       url:  'https://hij0527.github.io/'
@@ -1544,8 +1565,10 @@
   imgprop: 'frame'
   authors:
     - name: Shang-Fu Chen
+      equal_contribution: true
       url: 'https://shangfuchen.github.io/'
     - name: Co Yong
+      equal_contribution: true
       url: 'https://coyoung41.github.io/'
     - name: Shao-Hua Sun
       url: 'https://shaohua0116.github.io/'
