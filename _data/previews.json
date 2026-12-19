@@ -1,0 +1,140 @@
+{
+  "/images/profile_talk.png": {
+    "webp": "/images/previews/profile_talk.e929a55dca9d40b0.webp"
+  },
+  "/images/projects/acil.png": {
+    "webp": "/images/previews/acil.c0d3047a87fb2018.webp"
+  },
+  "/images/projects/alpha_transfer.png": {
+    "webp": "/images/previews/alpha_transfer.2ee514651a6aacc4.webp"
+  },
+  "/images/projects/aram.png": {
+    "webp": "/images/previews/aram.30e0177574174c04.webp"
+  },
+  "/images/projects/avdc.png": {
+    "webp": "/images/previews/avdc.e6991c4fc20a9b7a.webp"
+  },
+  "/images/projects/billy.png": {
+    "webp": "/images/previews/billy.534c9afd1b8f78f7.webp"
+  },
+  "/images/projects/boss.gif": {
+    "webp": "/images/previews/boss.e912bd3822da64aa.webp",
+    "mp4": "/images/previews/boss.42634158a659508f.mp4"
+  },
+  "/images/projects/broader.png": {
+    "webp": "/images/previews/broader.3e4b0c4d13b41bcb.webp"
+  },
+  "/images/projects/coot.png": {
+    "webp": "/images/previews/coot.3a6372dcfb3088cb.webp"
+  },
+  "/images/projects/creativity_eval.png": {
+    "webp": "/images/previews/creativity_eval.3897648d59030978.webp"
+  },
+  "/images/projects/dbc.png": {
+    "webp": "/images/previews/dbc.3ca8529758f00efb.webp"
+  },
+  "/images/projects/demo2program.png": {
+    "webp": "/images/previews/demo2program.08c23fe4a2da72ea.webp"
+  },
+  "/images/projects/difo.png": {
+    "webp": "/images/previews/difo.594ec5a37695db9e.webp"
+  },
+  "/images/projects/dmdr.png": {
+    "webp": "/images/previews/dmdr.2c0d0fee1e8ceaa1.webp"
+  },
+  "/images/projects/drail.png": {
+    "webp": "/images/previews/drail.365b2f2cd2b35af5.webp"
+  },
+  "/images/projects/fal.png": {
+    "webp": "/images/previews/fal.7892900f308bc5e4.webp"
+  },
+  "/images/projects/game_time.png": {
+    "webp": "/images/previews/game_time.ad16f4888eb89a16.webp"
+  },
+  "/images/projects/goal.png": {
+    "webp": "/images/previews/goal.0bac26b19c76422d.webp"
+  },
+  "/images/projects/hero.png": {
+    "webp": "/images/previews/hero.73802445b81ad3db.webp"
+  },
+  "/images/projects/hipo.png": {
+    "webp": "/images/previews/hipo.84e88450c0d9f003.webp"
+  },
+  "/images/projects/hprl.png": {
+    "webp": "/images/previews/hprl.22238c062e84ce4c.webp"
+  },
+  "/images/projects/ise.png": {
+    "webp": "/images/previews/ise.49a40bf307b291a4.webp"
+  },
+  "/images/projects/leaps.png": {
+    "webp": "/images/previews/leaps.884f291122f3911a.webp"
+  },
+  "/images/projects/llm_discussion.png": {
+    "webp": "/images/previews/llm_discussion.f3ef7968b60fe817.webp"
+  },
+  "/images/projects/llmgs.png": {
+    "webp": "/images/previews/llmgs.660a3b9b3596303b.webp"
+  },
+  "/images/projects/locavqg.png": {
+    "webp": "/images/previews/locavqg.b893f376eb517c4c.webp"
+  },
+  "/images/projects/mmaml.png": {
+    "webp": "/images/previews/mmaml.ad551e542ca4ffb7.webp"
+  },
+  "/images/projects/mumomaml.png": {
+    "webp": "/images/previews/mumomaml.b8cd5216fb7dd690.webp"
+  },
+  "/images/projects/pga.png": {
+    "webp": "/images/previews/pga.9343c4ff1a9f7863.webp"
+  },
+  "/images/projects/physcap.gif": {
+    "webp": "/images/previews/physcap.9fbdced1c09a33bf.webp",
+    "mp4": "/images/previews/physcap.298e473d5be0c6ff.mp4"
+  },
+  "/images/projects/planning_drl.png": {
+    "webp": "/images/previews/planning_drl.164fd9f505e9181b.webp"
+  },
+  "/images/projects/preference_vector.png": {
+    "webp": "/images/previews/preference_vector.b29c6b40c5fb06c1.webp"
+  },
+  "/images/projects/prism.png": {
+    "webp": "/images/previews/prism.cafbd6bb82e2f147.webp"
+  },
+  "/images/projects/qmp.png": {
+    "webp": "/images/previews/qmp.09eaf525c4a985da.webp"
+  },
+  "/images/projects/reborn.png": {
+    "webp": "/images/previews/reborn.fb60c9376f1f7b9d.webp"
+  },
+  "/images/projects/sadflower.png": {
+    "webp": "/images/previews/sadflower.f5ed671713e1f950.webp"
+  },
+  "/images/projects/sharp_bc.png": {
+    "webp": "/images/previews/sharp_bc.c40113365e15a6a6.webp"
+  },
+  "/images/projects/simpl.png": {
+    "webp": "/images/previews/simpl.8e281a18940311df.webp"
+  },
+  "/images/projects/simtube.png": {
+    "webp": "/images/previews/simtube.0a6b9aaf72a88600.webp"
+  },
+  "/images/projects/smith.png": {
+    "webp": "/images/previews/smith.a41acf00dcd70701.webp"
+  },
+  "/images/projects/stm.png": {
+    "webp": "/images/previews/stm.14e47c2e184ee298.webp"
+  },
+  "/images/projects/teaching_monster.png": {
+    "webp": "/images/previews/teaching_monster.46eb620959c06500.webp"
+  },
+  "/images/projects/transition.png": {
+    "webp": "/images/previews/transition.16720eb09db1e13a.webp"
+  },
+  "/images/projects/tsaf.gif": {
+    "webp": "/images/previews/tsaf.e39a5e6f6bb58860.webp",
+    "mp4": "/images/previews/tsaf.a6adfe4c2f9d56b3.mp4"
+  },
+  "/images/projects/view.png": {
+    "webp": "/images/previews/view.180aa60b64589880.webp"
+  }
+}

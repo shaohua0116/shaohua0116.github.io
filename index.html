@@ -11,7 +11,8 @@ description: "Shao-Hua Sun, Associate Professor at National Taiwan University. R
   </div>
   <div class="profile-card">
     <div class="portrait-panel">
-      <img class="portrait" src="{{ site.data.bio.head_pic }}" width="1024" height="1024" alt="Shao-Hua Sun giving a talk">
+      {% assign portrait = site.data.previews[site.data.bio.head_pic] %}
+      <img class="portrait" fetchpriority="high" src="{{ portrait.webp | default: site.data.bio.head_pic | relative_url }}" width="1024" height="1024" alt="Shao-Hua Sun giving a talk">
     </div>
     <div class="profiles">
       {{ site.data.bio.email }}

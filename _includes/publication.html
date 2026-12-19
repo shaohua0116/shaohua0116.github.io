@@ -1,7 +1,17 @@
 <div class="pub" data-categories="{{ publication.categories | join: '|' | escape }}">
   {% if publication.imgurl and publication.imgurl != empty %}
   <div class="pub-left">
-    <img loading="lazy" alt="" class="intro-img {{publication.imgprop}}" src="{{ publication.imgurl | prepend: site.baseurl }}"/>
+    {% assign preview = site.data.previews[publication.imgurl] %}
+    {% assign thumbnail = preview.webp | default: publication.imgurl %}
+    {% if preview.mp4 %}
+    <picture data-video="{{ preview.mp4 | relative_url }}" data-poster="{{ thumbnail | relative_url }}">
+      <source type="image/webp" srcset="{{ thumbnail | relative_url }}">
+      {% comment %}Keep the animated GIF for the lab snapshot, which imports only img src.{% endcomment %}
+      {% assign thumbnail = publication.imgurl %}
+    {% endif %}
+    <img loading="{% if forloop.index <= 2 %}eager{% else %}lazy{% endif %}" decoding="async"
+         alt="" class="intro-img {{ publication.imgprop }}" src="{{ thumbnail | relative_url }}"/>
+    {% if preview.mp4 %}</picture>{% endif %}
   </div>
   {% endif %}
   <div class="pub-right">
