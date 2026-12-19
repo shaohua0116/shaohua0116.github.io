@@ -6,6 +6,9 @@
 {% if include.highlights %}
   {% assign sorted_publications = sorted_publications | where: 'robot_highlight', true %}
 {% endif %}
+{% assign pinned = sorted_publications | where: 'pinned', true %}
+{% assign unpinned = sorted_publications | where_exp: 'paper', 'paper.pinned != true' %}
+{% assign sorted_publications = pinned | concat: unpinned %}
 {% if include.limit %}
   {% assign sorted_publications = sorted_publications | slice: 0, include.limit %}
 {% endif %}

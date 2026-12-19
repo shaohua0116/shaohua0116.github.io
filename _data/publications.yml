@@ -152,6 +152,39 @@
       url: '/bibtex/teaching_monster.txt'
   publisher: 'AAAI Conference on Artificial Intelligence (AAAI) 2027, AI for Social Impact Special Track'
 
+- title: "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation"
+  categories: ["Robot Learning", "Robotic Manipulation", "Imitation Learning", "Foundation Models"]
+  date: "2027-01-01" # Year-only preprint sorting date
+  imgurl: '/images/projects/tsaf.gif'
+  pinned: true
+  robot_highlight: true
+  imgprop: 'frame'
+  authors:
+    - name: "Yu Chan"
+      url: 'https://charlie8612.github.io/'
+      equal_contribution: true
+    - name: "Shao-Xiang Yuan"
+      url: 'https://brian4685380.github.io/'
+      equal_contribution: true
+    - name: "Wen-Ai Ho"
+      equal_contribution: true
+    - name: "Chen-Yu Lin"
+      url: 'https://tripled0232.github.io/'
+      equal_advisory_contribution: true
+    - name: "Shao-Hua Sun"
+      url: 'https://shaohua0116.github.io/'
+      equal_advisory_contribution: true
+      me: true
+  publisher: "Preprint, 2027"
+  desc: "Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We introduce THINK SLOW, ACT FAST (TSAF): a real-to-sim-to-real framework that distills frontier agents into real-time visuomotor policies for dynamic manipulation. Our key insight is that pausing the simulation while the agent reasons lets it demonstrate dynamic tasks regardless of its latency. From a short real-world recording without expert demonstrations, TSAF reconstructs the task in simulation, where the agent demonstrates it while deciding how long the simulation advances between decisions. We augment demonstrations with perturbed object motion and distill them into a latency-aware policy deployed with simulated background patching."
+  tags:
+    - name: "Paper"
+      url: "https://think-slow-act-fast.github.io/paper.pdf"
+    - name: "Project Page"
+      url: "https://think-slow-act-fast.github.io/"
+    - name: "Bibtex"
+      url: "/bibtex/tsaf.txt"
+
 - title: 'Joint Optimization of Tool Creation and Use for Large Language Model Agents'
   categories: ["Reinforcement Learning", "Program Synthesis", "Foundation Models"]
   date: '2026-12-06'
@@ -905,7 +938,6 @@
 
 - title: 'Diffusion Model-Augmented Behavioral Cloning'
   categories: ["Reinforcement Learning", "Generative Models", "Imitation Learning"]
-  robot_highlight: true
   date: '2024-07-21'
   conferences: ['ICML 2024']
   imgurl: '/images/projects/dbc.png'

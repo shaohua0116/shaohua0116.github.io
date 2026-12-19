@@ -1,0 +1,7 @@
+@unpublished{chan2027think,
+  title  = {Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation},
+  author = {Chan, Yu and Yuan, Shao-Xiang and Ho, Wen-Ai and Lin, Chen-Yu and Sun, Shao-Hua},
+  note   = {Preprint},
+  year   = {2027},
+  url    = {https://think-slow-act-fast.github.io/paper.pdf}
+}
