@@ -243,7 +243,7 @@
   date: '2026-12-12'
   conferences: ['NeurIPS 2026', 'CoRL 2026']
   workshop_paper: true
-  imgurl: '/images/projects/physcap.png'
+  imgurl: '/images/projects/physcap.gif'
   imgprop: 'frame'
   authors:
     - name: Chen-Yu Lin
