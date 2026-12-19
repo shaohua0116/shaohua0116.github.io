@@ -192,7 +192,7 @@
       url: 'https://shaohua0116.github.io/'
       equal_advisory_contribution: true
       me: true
-  publisher: "Preprint, 2027"
+  publisher: "Preprint 2027"
   desc: "Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We introduce THINK SLOW, ACT FAST (TSAF): a real-to-sim-to-real framework that distills frontier agents into real-time visuomotor policies for dynamic manipulation. Our key insight is that pausing the simulation while the agent reasons lets it demonstrate dynamic tasks regardless of its latency. From a short real-world recording without expert demonstrations, TSAF reconstructs the task in simulation, where the agent demonstrates it while deciding how long the simulation advances between decisions. We augment demonstrations with perturbed object motion and distill them into a latency-aware policy deployed with simulated background patching."
   tags:
     - name: "Paper"
