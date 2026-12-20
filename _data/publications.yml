@@ -538,6 +538,7 @@
   status:   ''
 
 - title: 'Implicit State Estimation via Video Replanning'
+  robot_highlight: true
   categories: ["Robot Learning", "Robotic Manipulation", "Planning & Control"]
   date: '2025-07-19'
   conferences: ['ICML 2025']
@@ -983,7 +984,6 @@
 
 - title: 'Learning to Act from Actionless Videos through Dense Correspondences'
   categories: ["Robot Learning", "Robotic Manipulation", "Imitation Learning", "Planning & Control"]
-  robot_highlight: true
   date: '2024-05-07'
   conferences: ['ICLR 2024']
   imgurl: '/images/projects/avdc.png'
