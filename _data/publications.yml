@@ -195,7 +195,7 @@
   desc: "Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We introduce THINK SLOW, ACT FAST (TSAF): a real-to-sim-to-real framework that distills frontier agents into real-time visuomotor policies for dynamic manipulation. Our key insight is that pausing the simulation while the agent reasons lets it demonstrate dynamic tasks regardless of its latency. From a short real-world recording without expert demonstrations, TSAF reconstructs the task in simulation, where the agent demonstrates it while deciding how long the simulation advances between decisions. We augment demonstrations with perturbed object motion and distill them into a latency-aware policy deployed with simulated background patching. With 20 agent demonstrations per task, TSAF achieves 75%, 65%, and 45% real-world success when catching a rolling ball, tossing a cube into a moving basket, and catching a bouncing ball. Thus, frontier agents can teach robots dynamic skills by reasoning at their own pace. Project page: <a href=\"https://think-slow-act-fast.github.io/\">https://think-slow-act-fast.github.io/</a>."
   tags:
     - name: "Paper"
-      url: "https://think-slow-act-fast.github.io/paper.pdf"
+      url: "https://arxiv.org/abs/2612.32909"
     - name: "Project Page"
       url: "https://think-slow-act-fast.github.io/"
     - name: "Bibtex"
