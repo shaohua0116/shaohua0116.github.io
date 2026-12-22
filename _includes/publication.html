@@ -1,4 +1,10 @@
-<div class="pub" data-categories="{{ publication.categories | join: '|' | escape }}">
+{% assign ordered_categories = '' | split: ',' %}
+{% for category in site.data.publication_categories %}
+  {% if publication.categories contains category %}
+    {% assign ordered_categories = ordered_categories | push: category %}
+  {% endif %}
+{% endfor %}
+<div class="pub" data-categories="{{ ordered_categories | join: '|' | escape }}">
   {% if publication.imgurl and publication.imgurl != empty %}
   <div class="pub-left">
     {% assign preview = site.data.previews[publication.imgurl] %}
@@ -53,9 +59,9 @@
     </div>
     {% endif %}
 
-    {% if publication.categories.size > 0 %}
+    {% if ordered_categories.size > 0 %}
     <div class="publication-categories">
-      {% for category in publication.categories %}
+      {% for category in ordered_categories %}
       <span class="publication-category publication-category--{{ category | slugify }}">{{ category | escape }}</span>
       {% endfor %}
     </div>
